@@ -174,6 +174,18 @@
       .edition-grid { grid-template-columns: 1fr; }
       .edition-card { min-height: 0; }
     }
+    .release-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 20px; }
+    .release-grid .release { display: flex; flex-direction: column; min-width: 0; }
+    .release-grid .release-aside { min-height: 165px; order: 0; }
+    .release-grid .release-number { font-size: 120px; }
+    .release-grid .release-main { padding: clamp(26px, 3.4vw, 42px); flex: 1; display: flex; flex-direction: column; align-items: flex-start; }
+    .release-grid .release h3 { font-size: clamp(24px, 2.7vw, 34px); }
+    .release-grid .release h3 span { font-size: .75em; }
+    .release-grid .release .status { margin-bottom: 20px; }
+    .release-grid .release .button { margin-top: auto; }
+    .photography-aside { background: #304e65; }
+    .edition-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    @media (max-width: 620px) { .release-grid, .edition-grid { grid-template-columns: 1fr; } }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .button { transition: none; } }
   </style>
 </head>
@@ -188,7 +200,7 @@
         <a href="#editions">Editions</a>
         <a href="#method">Taxonomy</a>
         <a href="#future">Roadmap</a>
-        <a class="nav-cta" href="./versions/v1.0/">Atlasを開く <span aria-hidden="true">↗</span></a>
+        <a class="nav-cta" href="#about">Atlasを選ぶ <span aria-hidden="true">↓</span></a>
       </nav>
     </div>
   </header>
@@ -200,10 +212,10 @@
           <h1>画風を、<br><em>名前から特徴へ。</em></h1>
           <p class="lead">「水彩風」「アニメ風」「浮世絵風」だけでは、表現の違いは語り尽くせない。線、色、質感、形、陰影——。画風を読み解き、選び、画像生成に活かすためのアトラス。</p>
           <div class="actions">
-            <a class="button primary" href="./versions/v1.0/">50画風を探索する <span class="arrow" aria-hidden="true">↗</span></a>
-            <a class="button secondary" href="#method">分類の考え方 <span class="arrow" aria-hidden="true">↓</span></a>
+            <a class="button primary" href="./versions/v1.0/">絵画版を開く <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="button primary" href="./photography/versions/v1.0/">写真版を開く <span class="arrow" aria-hidden="true">↗</span></a>
           </div>
-          <p class="micro-note">総合画風版と<a href="./photography/versions/v1.0/">写真版</a>のv1.0を公開中</p>
+          <p class="micro-note">絵画版50画風・写真版50スタイルのv1.0を公開中</p>
         </div>
         <div class="hero-art" role="img" aria-label="水彩、版画、幾何学的イラストを表した3枚のアートカード">
           <span class="star-dot" aria-hidden="true"></span>
@@ -256,8 +268,8 @@
 
     <div class="stats" aria-label="プロジェクト概要">
       <div class="wrap stats-grid">
-        <div class="stat"><strong>50</strong><span>収録画風 / v1.0</span></div>
-        <div class="stat"><strong>5</strong><span>記述レイヤー / A–E</span></div>
+        <div class="stat"><strong>100</strong><span>収録スタイル / 各50</span></div>
+        <div class="stat"><strong>2</strong><span>公開エディション</span></div>
         <div class="stat"><strong>v1.0</strong><span>現在の公開バージョン</span></div>
       </div>
     </div>
@@ -266,26 +278,38 @@
       <div class="wrap">
         <div class="section-head">
           <div><p class="kicker">01 / Explore</p><h2 id="about-title">画風の世界を探索する。</h2></div>
-          <p class="section-note">総合画風版と写真版のv1.0を公開しています。</p>
+          <p class="section-note">絵画版・写真版の2つのアトラスから、好みの表現を探索できます。</p>
         </div>
-        <article class="release">
-          <div class="release-main">
-            <div class="status">AVAILABLE NOW</div>
-            <h3>Art Style Atlas<br><span>Version 1.0</span></h3>
-            <p>最初の公開版は、幅広い表現を横断する<strong>総合画風版（50画風）</strong>。画風ごとの視覚的特徴を読み解き、画像生成の指示文づくりに活用できます。分野別のアトラスとして、写真版も公開しています。</p>
-            <ul class="feature-list" aria-label="主な収録内容"><li>50画風</li><li>画風の探索</li><li>特徴の解説</li><li>画像生成プロンプト</li></ul>
-            <a class="button primary" href="./versions/v1.0/">v1.0 を開く <span class="arrow" aria-hidden="true">↗</span></a>
-          </div>
-          <div class="release-aside" aria-hidden="true"><span class="release-number">50</span><small>ART STYLES / VOL. 01</small></div>
-        </article>
+        <div class="release-grid">
+          <article class="release">
+            <div class="release-aside" aria-hidden="true"><span class="release-number">50</span><small>ART STYLES</small></div>
+            <div class="release-main">
+              <div class="status">AVAILABLE NOW · v1.0</div>
+              <h3>絵画版<br><span>Art Style Atlas</span></h3>
+              <p>水彩、油彩、版画など50画風。線、色、質感、形などの特徴から好みの表現を選び、画像生成プロンプトを作成できます。</p>
+              <ul class="feature-list" aria-label="主な収録内容"><li>50画風</li><li>特徴の解説</li><li>画像生成プロンプト</li></ul>
+              <a class="button primary" href="./versions/v1.0/">絵画版を開く <span class="arrow" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="release">
+            <div class="release-aside photography-aside" aria-hidden="true"><span class="release-number">50</span><small>PHOTOGRAPHY STYLES</small></div>
+            <div class="release-main">
+              <div class="status">AVAILABLE NOW · v1.0</div>
+              <h3>写真版<br><span>Photography Style Atlas 50</span></h3>
+              <p>光、色調、質感、構図など50種類の写真スタイル。作例から好みの表現を選び、自分の被写体で画像生成プロンプトを作成できます。</p>
+              <ul class="feature-list" aria-label="主な収録内容"><li>50スタイル</li><li>特徴の解説</li><li>画像生成プロンプト</li></ul>
+              <a class="button primary" href="./photography/versions/v1.0/">写真版を開く <span class="arrow" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
     <section class="block editions" id="editions" aria-labelledby="editions-title">
       <div class="wrap">
         <div class="section-head">
-          <div><p class="kicker">02 / Growing collection</p><h2 id="editions-title">v1.0は、はじまりにすぎない。</h2></div>
-          <p class="section-note">総合画風版に続いて、写真表現を探索できる写真版を公開しました。</p>
+          <div><p class="kicker">02 / Growing collection</p><h2 id="editions-title">次のエディションへ。</h2></div>
+          <p class="section-note">絵画版・写真版に続く、新しいエディションを企画しています。</p>
         </div>
         <p class="editions-intro">「画風を探す」から「目的に合った表現を選ぶ」へ。分野ごとの技法・視覚属性・プロンプトを整理した<strong>テーマ別エディション</strong>を展開していきます。</p>
         <div class="edition-grid">
@@ -297,14 +321,7 @@
             <span class="edition-status">企画中</span>
           </article>
           <article class="edition-card">
-            <div class="edition-top"><span class="edition-index">VERSION 1.0</span><span class="edition-symbol photo" aria-hidden="true">◉</span></div>
-            <p class="edition-en">PHOTOGRAPHY</p>
-            <h3>写真版</h3>
-            <p>50種類の写真表現から好みのスタイルを選び、自分の被写体で画像生成プロンプトを作れます。</p>
-            <a class="edition-status" href="./photography/versions/v1.0/">公開中 · 写真版を開く</a>
-          </article>
-          <article class="edition-card">
-            <div class="edition-top"><span class="edition-index">NEXT / 03</span><span class="edition-symbol infographic" aria-hidden="true">▥</span></div>
+            <div class="edition-top"><span class="edition-index">NEXT / 02</span><span class="edition-symbol infographic" aria-hidden="true">▥</span></div>
             <p class="edition-en">INFOGRAPHICS</p>
             <h3>インフォグラフィック版</h3>
             <p>図解、ダイアグラム、データ可視化、説明図など。情報の階層、配色、レイアウト、視線誘導を整理する版。</p>
@@ -349,7 +366,7 @@
     <div class="wrap">
       <div class="footer-grid">
         <div><div class="footer-title">Art Style Atlas</div><p>Exploring the grammar of visual expression.</p></div>
-        <div class="footer-links"><a href="./versions/v1.0/">Atlas v1.0</a><a href="https://github.com/aokikenichi/art-style-atlas" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="#main">Back to top ↑</a></div>
+        <div class="footer-links"><a href="./versions/v1.0/">絵画版 v1.0</a><a href="./photography/versions/v1.0/">写真版 v1.0</a><a href="https://github.com/aokikenichi/art-style-atlas" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="#main">Back to top ↑</a></div>
       </div>
       <div class="copyright">© 2026 Art Style Atlas. An evolving visual style project.</div>
     </div>
