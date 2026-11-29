@@ -1,0 +1,1178 @@
+{
+  "project": "Photography Style Atlas 50",
+  "step": 3,
+  "counts": {
+    "representative_inherited": 6,
+    "representative_generated": 44,
+    "generated_not_selected": 1,
+    "subject_swap_tests": 4
+  },
+  "time_note": "Step 3 generation timestamps are UTC. Inherited entries retain the date in the source generation log.",
+  "entries": [
+    {
+      "style_id": "PS01",
+      "role": "representative",
+      "state": "inherited",
+      "tool": "OpenAI ImageGen",
+      "source_date": "2026-11-27 UTC",
+      "prompt": "身体性のあるモノクローム。床すれすれから撮る横位置の銀塩写真。成人ダンサーの裸足の踵が粗い板床に沈みこむように体重を受け、片足の土踏まずだけが浮く。左上の窓光が腱と木目を浅く横切る。重さと接地が中間灰の豊かな階調で伝わる。顔を画角から外す。 横位置。独立した一枚の写真作品。見出し・枠・説明文字なし。",
+      "reference_images": [],
+      "image": {
+        "path": "images/PS01.png",
+        "width": 1535,
+        "height": 1024,
+        "format": "PNG",
+        "sha256": "33c33959da052b08984e3c3a0275de6ceb18f77cb3b667c9e063ad6a296f4b26",
+        "original_sha256": "33c33959da052b08984e3c3a0275de6ceb18f77cb3b667c9e063ad6a296f4b26",
+        "origin": "inherited",
+        "source_archive": "Photography_Style_Atlas_v2.0_Pages.zip",
+        "source_asset": "originals/HA37.png",
+        "legacy_id": "HA37"
+      }
+    },
+    {
+      "style_id": "PS01",
+      "attempt_id": "PS01_probe",
+      "role": "subject_swap_test",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:45:49.905Z",
+      "returned_at_utc": "2026-11-29T01:46:52.691Z",
+      "prompt": "Subject（被写体・場面）: ロープを引く成人作業者の手と作業台に押し付けた前腕。体重をロープに移す瞬間。\nStyle（表現）: 白黒。身体と支持面が接する高さから寄り、たわみや皮膚・布の圧縮で加わる力を見せる。荷重を受ける部分と力が抜ける部分を一画面に置き、低い斜光と連続する銀灰の中間調で両面の質感をつなぐ。\nOptions（任意）: 横位置3:2。手、前腕、木の作業台に寄る。",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "quality/PS01_alternate.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "fbadd4e14d87cc05ce4a126c9848a203f90b827e72a4bfac1e6da58f2a922b16",
+        "original_sha256": "882c3c903867638d1f7b77c36313eca5208cf49f9db39be41954d91ec74857f7"
+      },
+      "review": {
+        "prompt_language": "ja",
+        "subject_change_ja": "踵と床 → ロープを引く手と前腕",
+        "finding_ja": "手にかかる張力と前腕を受ける木の面が、斜光と連続する灰色でつながる。",
+        "status": "pass"
+      }
+    },
+    {
+      "style_id": "PS02",
+      "role": "representative",
+      "state": "inherited",
+      "tool": "OpenAI ImageGen",
+      "source_date": "2026-11-27 UTC",
+      "prompt": "荒々しいモノクローム。夜の高架下、貨物列車が通り過ぎる瞬間。手前の金網を斜めに断ち、車輪の白い軌跡と墨のような黒い影を衝突させる。強い銀粒子、わずかに傾いた地平、光がにじむ手持ちスナップ。読めるディテールはごく狭い帯に残す。 横位置。独立した一枚の写真作品。見出し・枠・説明文字なし。",
+      "reference_images": [],
+      "image": {
+        "path": "images/PS02.png",
+        "width": 1536,
+        "height": 1024,
+        "format": "PNG",
+        "sha256": "097058c950355f244a71731901e15fa1db9aeef94b9aa107843ed2a8db6aa587",
+        "original_sha256": "097058c950355f244a71731901e15fa1db9aeef94b9aa107843ed2a8db6aa587",
+        "origin": "inherited",
+        "source_archive": "Photography_Style_Atlas_v2.0_Pages.zip",
+        "source_asset": "originals/HA38.png",
+        "legacy_id": "HA38"
+      }
+    },
+    {
+      "style_id": "PS03",
+      "role": "representative",
+      "state": "inherited",
+      "tool": "OpenAI ImageGen",
+      "source_date": "2026-11-27 UTC",
+      "prompt": "日常の詩情。団地の台所の朝、伏せた薄い透明のコップを白い布巾の横にひとつ。低い窓光が屈折して淡い光の輪を少し離れたクリーム色の壁に落とす。画面の半分を空け、暖色と淡い灰青の静かな往復。生活の途中に偶然見つけた小さな呼応を、自然なカラー写真で。 横位置。独立した一枚の写真作品。見出し・枠・説明文字なし。",
+      "reference_images": [],
+      "image": {
+        "path": "images/PS03.png",
+        "width": 1536,
+        "height": 1024,
+        "format": "PNG",
+        "sha256": "692a08383f81f2017e4a43e4ef97505b8fa9d1ce27caddbcb1a4223d7c7d04a9",
+        "original_sha256": "692a08383f81f2017e4a43e4ef97505b8fa9d1ce27caddbcb1a4223d7c7d04a9",
+        "origin": "inherited",
+        "source_archive": "Photography_Style_Atlas_v2.0_Pages.zip",
+        "source_asset": "originals/HA39.png",
+        "legacy_id": "HA39"
+      }
+    },
+    {
+      "style_id": "PS04",
+      "role": "representative",
+      "state": "inherited",
+      "tool": "OpenAI ImageGen",
+      "source_date": "2026-11-27 UTC",
+      "prompt": "アヴァンギャルド写真。暗室で感光紙に直接載せた螺旋状の金属ばねと半透明の折り紙のフォトグラム。黒地に接触した細い白線、紙が浮いた箇所の軟らかな半影。途中で一度ばねがずれて二重の輪郭が走る。物体と像の一対一対応を崩す大胆な非対称構成。 横位置。独立した一枚の写真作品。見出し・枠・説明文字なし。",
+      "reference_images": [],
+      "image": {
+        "path": "images/PS04.png",
+        "width": 1536,
+        "height": 1024,
+        "format": "PNG",
+        "sha256": "086d62ce0c756ab12aba54db51517e1b19ba1f19fe124ed176e376206c0b7cd1",
+        "original_sha256": "086d62ce0c756ab12aba54db51517e1b19ba1f19fe124ed176e376206c0b7cd1",
+        "origin": "inherited",
+        "source_archive": "Photography_Style_Atlas_v2.0_Pages.zip",
+        "source_asset": "originals/HA40.png",
+        "legacy_id": "HA40"
+      }
+    },
+    {
+      "style_id": "PS05",
+      "role": "representative",
+      "state": "inherited",
+      "tool": "OpenAI ImageGen",
+      "source_date": "2026-11-27 UTC",
+      "prompt": "映画的抒情写真。夜明け直前の港の待合室。画面左端の開いた戸の外に小さな船の船尾だけが見切れ、右手前の青灰色のベンチに暖色の細い光が残る。室内から埠頭、霞む対岸まで三層の奥行き。人物を置かず、去った直後の時間を横長のカラー写真一枚に感じさせる。 横位置。独立した一枚の写真作品。見出し・枠・説明文字なし。",
+      "reference_images": [],
+      "image": {
+        "path": "images/PS05.png",
+        "width": 1672,
+        "height": 941,
+        "format": "PNG",
+        "sha256": "b71ae0eec98aea0d9d26ccccd6df9808c60b1aaa1deea10a6df8361aea37a63b",
+        "original_sha256": "b71ae0eec98aea0d9d26ccccd6df9808c60b1aaa1deea10a6df8361aea37a63b",
+        "origin": "inherited",
+        "source_archive": "Photography_Style_Atlas_v2.0_Pages.zip",
+        "source_asset": "originals/HA41.png",
+        "legacy_id": "HA41"
+      }
+    },
+    {
+      "style_id": "PS06",
+      "role": "representative",
+      "state": "inherited",
+      "tool": "OpenAI ImageGen",
+      "source_date": "2026-11-27 UTC",
+      "prompt": "物質と時間の美学。何十回も貼り替えられた街角の掲示板を真正面から撮影。裂けた紙の断面に日焼けした朱、藍、生成りの層、雨が作った波打ちと古い糊の薄い艶。横からの曇り日の光で層の厚みがわかる。文字は判読できない。面全体に異なる時間が積もるカラー写真。 横位置。独立した一枚の写真作品。見出し・枠・説明文字なし。",
+      "reference_images": [],
+      "image": {
+        "path": "images/PS06.png",
+        "width": 1536,
+        "height": 1024,
+        "format": "PNG",
+        "sha256": "9afda966bab11b2d12313866e65380d4e304a165f57c1095f5789fd71920628c",
+        "original_sha256": "9afda966bab11b2d12313866e65380d4e304a165f57c1095f5789fd71920628c",
+        "origin": "inherited",
+        "source_archive": "Photography_Style_Atlas_v2.0_Pages.zip",
+        "source_asset": "originals/HA42.png",
+        "legacy_id": "HA42"
+      }
+    },
+    {
+      "style_id": "PS07",
+      "attempt_id": "PS07_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:40:17.109Z",
+      "returned_at_utc": "2026-11-29T01:41:44.511Z",
+      "prompt": "Vertical 4:5 photographic pictorialism, a rain-cleared early-twilight square beside an old tram depot. One lamppost flames into warm halation; its dim reflection runs vertically through a broad puddle, bare branches and distant buildings arranged as graphite-brown masses. Simulate a delicate gum-bichromate photographic print, gentle diffusion of highlights and low microcontrast. Keep midtone depth, moist air and recognizable photographic light, with no visible brushstrokes. Three quiet grounds, no close-up person. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS07.webp",
+        "width": 1122,
+        "height": 1402,
+        "format": "WEBP",
+        "sha256": "5babb3c54b5b1df3afdec293990316fcf91a9c5200b0cbf14f4b6e854cff4f9f",
+        "original_sha256": "6f37d5eedfe44210deacfeb04fdc9744518268fb45562a41dbcbd93857a34274",
+        "origin": "generated",
+        "attempt_id": "PS07_1"
+      }
+    },
+    {
+      "style_id": "PS08",
+      "attempt_id": "PS08_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:40:17.110Z",
+      "returned_at_utc": "2026-11-29T01:42:48.351Z",
+      "prompt": "Vertical 4:5 straight black-and-white large-format studio photograph of a single ivory nautilus shell, broken open to show a sinuous spiral and natural ridges. At near eye level, the shell rises like an architectural sculpture above an unobtrusive black plinth. Use one narrow white side light sweeping the curves, dense black seamless field, deep critical focus across the shell and gentle highlight rolloff. Make every ridge and transition visibly tactile, with photographic precision and restrained framing. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS08.webp",
+        "width": 1122,
+        "height": 1402,
+        "format": "WEBP",
+        "sha256": "6be7a965c9f079b501a215c8f6fda71dd7bf7f33d943b2eefffc0d056bdc407c",
+        "original_sha256": "36d37810341a2f75a4fe07fa408d2fd702af16b8143cd95009b30491158e3c85",
+        "origin": "generated",
+        "attempt_id": "PS08_1"
+      }
+    },
+    {
+      "style_id": "PS09",
+      "attempt_id": "PS09_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:40:17.110Z",
+      "returned_at_utc": "2026-11-29T01:42:25.937Z",
+      "prompt": "Horizontal 3:2 fine-art black-and-white Zone System landscape. From an elevated granite shelf a glacial river winds through a dark conifer valley toward a snow line and broad peaks under slate clouds. A narrow break in the cloud sends soft sun onto a pale river bend. Large-format deep focus from lichen on foreground rock to distant snow, differentiated shadow detail, bright snow with texture, luminous river separate from white sky; silvery middle tones and no HDR halos. Grand but geographically plausible. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS09.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "4da00531ece42a30296eee3b201ff4149f6208ae5e71f8a601f2bc49acec9c25",
+        "original_sha256": "8de6f47a1f811ffcd6d163cc40268cd3b54306079a5b041f3135fa6c974272b9",
+        "origin": "generated",
+        "attempt_id": "PS09_1"
+      }
+    },
+    {
+      "style_id": "PS10",
+      "attempt_id": "PS10_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:40:17.110Z",
+      "returned_at_utc": "2026-11-29T01:41:21.761Z",
+      "prompt": "Vertical 4:5 intimate social documentary color portrait at dawn inside a small cooperative repair shop in a flood-prone delta. A middle-aged woman who maintains communal bicycles sits beside her own workbench, conversing with the unseen photographer, one hand resting on an unfinished wheel. A repaired apron, tool rack, and rain marks on the door show the conditions of work. Soft available light from the front door, a simple 40 mm near eye-level viewpoint, realistic skin, quiet direct agency, everyday clutter kept legible. Honest restrained color and no staged hardship. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS10.webp",
+        "width": 1122,
+        "height": 1402,
+        "format": "WEBP",
+        "sha256": "b2c341bc21b5adb0e5519ee78aec29c55e6e9195a30b45251fe208fd75f5bffb",
+        "original_sha256": "fcb2ca39ec4d5957bd7097cc29d7643b08a3ccecb3c33e3d2f9f9d1132c065e4",
+        "origin": "generated",
+        "attempt_id": "PS10_1"
+      }
+    },
+    {
+      "style_id": "PS11",
+      "attempt_id": "PS11_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:40:17.110Z",
+      "returned_at_utc": "2026-11-29T01:40:42.393Z",
+      "prompt": "Horizontal 3:2 black-and-white decisive-moment street photograph after rain. A lone cyclist passes a circular opening in a light concrete retaining wall. At the photographed instant the rear wheel exactly lines up with the near edge of that opening and both circles recur in a long foreground puddle. Eye-level 35 mm medium-distance framing, sharp gesture and spinning spokes still legible, modest silver grain, empty space ahead, documentary street light, anatomically plausible figure and bike. Make the coincidence readable but fleeting. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "generated_not_selected",
+      "review": {
+        "selection_note_ja": "路面と人物の動作がより明確なPS11_2を採用。"
+      },
+      "original_sha256": "19f6c3b3b5b1ff18d46166a3107e78ba2e575ddc43cdcb2c5eea3421546ee881"
+    },
+    {
+      "style_id": "PS11",
+      "attempt_id": "PS11_2",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:47:48.297Z",
+      "returned_at_utc": "2026-11-29T01:48:07.798Z",
+      "prompt": "Horizontal 3:2 decisive-moment black-and-white street photograph on a bright morning at a public concrete plaza. A pedestrian in a dark coat takes a wide airborne stride over a thin zigzag expansion joint, caught precisely at the instant their legs split. A strong real diagonal sunlight shadow below echoes the legs and crosses one angular joint, so the moving figure, silhouette shadow and plain ground geometry snap together visually. Camera at ordinary standing height and medium distance with a 35 mm candid view looking just slightly down, showing the entire pedestrian, the shadow and the empty surface ahead. Crisp shapely gesture, medium-fast shutter realism, modest silver grain, sparse frame with space to read the timing, recognizable public space. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS11.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "8276c42dfd71182c6780b895e67b65dbd2251b0468da3f21350e7727a4fd37f9",
+        "original_sha256": "23476b3acb1d7e3cf60828ab7e3d2ff64d1734d0b658555699e4ba94312f691a",
+        "origin": "generated",
+        "attempt_id": "PS11_2"
+      }
+    },
+    {
+      "style_id": "PS12",
+      "attempt_id": "PS12_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:11.451Z",
+      "returned_at_utc": "2026-11-29T01:46:38.661Z",
+      "prompt": "Horizontal 3:2 layered color street photograph viewed obliquely through the window of a harbor kiosk. Three distinct depths in one frame: a cropped vermilion window jamb and a pale sticker without readable lettering at arm’s length, the cashier handing a paper cup to a visitor inside, and a reflected ferryman in a mustard coat passing across deep blue water. Each action points a different way. Observational 35 mm framing, residual glass reflections, clear color separations, natural gray daylight and a plausible layered exposure. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS12.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "3b02c12092c3afce94063f30b28c5f73be9deac8009635163623339b3b990189",
+        "original_sha256": "8236305d0a7772424edaac9614b2618f9ccb974c2f33c6f9a9fe2fd9155c0c26",
+        "origin": "generated",
+        "attempt_id": "PS12_1"
+      }
+    },
+    {
+      "style_id": "PS13",
+      "attempt_id": "PS13_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:11.451Z",
+      "returned_at_utc": "2026-11-29T01:42:57.146Z",
+      "prompt": "Vertical 4:5 New Color street photograph of the underside of a corner laundromat awning, quietly banal. One massive vermilion overhang dominates nearly three quarters of the diagonal upward composition. A narrow blue electrical conduit runs along one edge, and a small undecorated white bulb hangs just where the lines change direction. Include a sliver of warm gray sky. Midday 35 mm color transparency character, faithful paint texture and confident primary color, sharp urban geometry with ordinary wear. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS13.webp",
+        "width": 1122,
+        "height": 1402,
+        "format": "WEBP",
+        "sha256": "6ae8842d4a664a4929a46dbcb989392f809fa245389119cbd2d16fa75b2df747",
+        "original_sha256": "25b9bf9d353ade20f0d8adb6f89594cc4cc7dea48ac0c947796ca81b73e1634d",
+        "origin": "generated",
+        "attempt_id": "PS13_1"
+      }
+    },
+    {
+      "style_id": "PS14",
+      "attempt_id": "PS14_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:11.452Z",
+      "returned_at_utc": "2026-11-29T01:42:37.605Z",
+      "prompt": "Horizontal 3:2 street-level night photograph of a rain-drenched narrow port market during evening service. A few overlapping umbrellas recede at different distances. Turquoise fluorescent stall strips and red signs without legible text are discrete real light sources, with physically corresponding elongated reflections on corrugated wet asphalt. Deep unlit pockets between stalls, light rain visible only in beams, crowded edges and a dark lane opened down the center. True photographic texture, normal night exposure, subtle halation and plausible color. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS14.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "c533c456a60e7c2d3e464be2e0fb2e237ba63b5a00096d47c1cb56955284021e",
+        "original_sha256": "151f67bb44b1dbba29426ffb79e1d1bb25343c3b57060c424f14c12911ba9647",
+        "origin": "generated",
+        "attempt_id": "PS14_1"
+      }
+    },
+    {
+      "style_id": "PS15",
+      "attempt_id": "PS15_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:11.452Z",
+      "returned_at_utc": "2026-11-29T01:46:13.178Z",
+      "prompt": "Landscape 4:3 single early-2000s consumer digicam snapshot at a tiny gig afterparty. Two adult band friends lunge toward the compact at arm’s length, one laughing mid-sentence while a partly cropped sleeve enters from the edge. Tiny direct on-axis flash produces hot near highlights, unflattering hard light, short hard shadows and rapid falloff into the dark room. Small CCD sensor color, modest chroma noise, slight overexposure, unstaged tilt and corner clipping. Authentic private moment without retro graphics. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS15.webp",
+        "width": 1448,
+        "height": 1086,
+        "format": "WEBP",
+        "sha256": "3cb9730dd326b6ed13a96bfb95e77122d94e9ca929952ecafe5f64c2302c08f7",
+        "original_sha256": "241a0c20cd044a09b58d31e719bf8ede9486325cd1d5a152194d67c630401353",
+        "origin": "generated",
+        "attempt_id": "PS15_1"
+      }
+    },
+    {
+      "style_id": "PS16",
+      "attempt_id": "PS16_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:11.452Z",
+      "returned_at_utc": "2026-11-29T01:45:00.851Z",
+      "prompt": "Vertical 4:5 35 mm negative-color portrait with a Portra-like response. A middle-aged Black woman in a faded cinnamon knit top pauses by an outdoor orchard wall in bright open shade, turning toward an off-camera friend as she smiles with her eyes. Airy soft rolloff on cheeks, believable warm deep skin and natural freckles, smooth highlight-to-shadow transitions, soft sage and cream background kept understated, visible fine grain. Framed chest-up at conversational distance, 80 mm shallow but readable depth. Ordinary windowlike daylight. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS16.webp",
+        "width": 1122,
+        "height": 1402,
+        "format": "WEBP",
+        "sha256": "50f06f6d3169e29f7c1f52b37e7e22a8d4f380ddb3bc0d33cfaf0cd820aecc49",
+        "original_sha256": "9d28227c77433a1cebf55265d9bf5fc14212c053ec3b8024c94476a615881f6f",
+        "origin": "generated",
+        "attempt_id": "PS16_1"
+      }
+    },
+    {
+      "style_id": "PS17",
+      "attempt_id": "PS17_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:11.452Z",
+      "returned_at_utc": "2026-11-29T01:44:18.593Z",
+      "prompt": "Horizontal 3:2 cross-processed reversal-film photograph of a vacant chair swing ride at a weathered coastal amusement park. A hard midday bar of light crosses dusty coral plastic seats and pale concrete, pushing the highlights toward warm acid yellow; the long shaded recess and silver metal fixtures shift toward blue-green cyan. Pronounced but plausible E-6-in-C-41 channel crossover, uneven color response by brightness, moderately visible 35 mm grain, steep contrast and saturated isolated paint. Use a simple low three-quarter composition and exclude signage. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS17.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "92b1cf3cd7bcb66b8646045cd7e0570588d406174e22febc7deb3aeb01fd5915",
+        "original_sha256": "f70683b140657362c40a653c2cece921e4a82ea2471c6d8a8714f35a13db1072",
+        "origin": "generated",
+        "attempt_id": "PS17_1"
+      }
+    },
+    {
+      "style_id": "PS18",
+      "attempt_id": "PS18_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:11.452Z",
+      "returned_at_utc": "2026-11-29T01:45:35.332Z",
+      "prompt": "Horizontal 3:2 Kodachrome-era color documentary photo, late-1960s mountain bus depot seen in low afternoon sunlight. A mechanic with a red work shirt and grease-dark hands carries a toolbox from a warmly lit yellow bus into the blue shade of the garage. Keep thick warm reds and golden yellows distinct from one another, compact cool shadows with recoverable detail, fine slide-film grain and exceptionally crisp surface edges. The worker remains absorbed in the task. Use historically plausible bus construction and workwear, with no readable lettering. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS18.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "beb918678183b555d071066125ddc707a16dd534c5352d65becf243edc7633d4",
+        "original_sha256": "fce16891b3f698aaa9ed1d09bbba4fc0af34cff918ee1067b6a1c87bc2518c93",
+        "origin": "generated",
+        "attempt_id": "PS18_1"
+      }
+    },
+    {
+      "style_id": "PS19",
+      "attempt_id": "PS19_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:11.452Z",
+      "returned_at_utc": "2026-11-29T01:44:36.322Z",
+      "prompt": "A single upright integral instant film print fills the frame, viewed square-on with its physical warm white instant-print borders and visibly deeper lower margin. Within the nearly square photo window, a small paper-wrapped bouquet leans in a glass beside a sunny guesthouse curtain on a quiet morning. Soft focus, slight sage-green chemical drift in shadows, delicate cream highlights, restrained colors and the intimate informality of a personal memory. No extra background surrounding the print and no handwritten notes. Keep processing variation in the emulsion subtle. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS19.webp",
+        "width": 1136,
+        "height": 1385,
+        "format": "WEBP",
+        "sha256": "95b1a1be092de14fa43471ff84d44438cbb973386d720dfeee9692a9f43d3026",
+        "original_sha256": "637d26ad06ef56b2f698db8438cc10744db10050c956f48361b69cb387908261",
+        "origin": "generated",
+        "attempt_id": "PS19_1"
+      }
+    },
+    {
+      "style_id": "PS20",
+      "attempt_id": "PS20_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:11.452Z",
+      "returned_at_utc": "2026-11-29T01:45:50.178Z",
+      "prompt": "Horizontal 3:2 pinhole long exposure on monochrome paper negative, looking from a stone riverside footbridge toward a bend. Steady near railing and the distant far bank share the same gentle lack of critical focus, a solitary person walking across the bridge registers as a faint translucent trace near the rails, moving water fades into smooth gray. Organic corner falloff, soft but recognizable edges throughout, extended silver midtones and subtle paper-negative texture. The optical blur has no selective lens focus or round bokeh. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS20.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "3ad83c814509115ed69fd07aa00ab0dcc9ae4a64308cc22d12e54beaa3e77ae7",
+        "original_sha256": "1a69f219bc771a71d23057deb4fdcbe11b0ba288bbab5b69f16cb7a2a0ae71da",
+        "origin": "generated",
+        "attempt_id": "PS20_1"
+      }
+    },
+    {
+      "style_id": "PS21",
+      "attempt_id": "PS21_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:40:17.110Z",
+      "returned_at_utc": "2026-11-29T01:42:02.327Z",
+      "prompt": "Vertical 4:5 genuine-looking botanical cyanotype contact print on subtly fibrous cotton rag paper. Arrange one large branching dried seaweed frond diagonally from lower right to upper left and two small translucent wildflower petals well separated near a corner. The entire field is deep Prussian blue with pale blue where thin specimen tissue lets light through and nearly paper-white wherever it blocks UV. Edges sharpen at contact and soften only where branches lift. Render tiny branching structures and authentic slight processing variation. Flat photographic print, edge-to-edge blue with no frame. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS21.webp",
+        "width": 1122,
+        "height": 1402,
+        "format": "WEBP",
+        "sha256": "da17b65c50743cf334001483712b9b6e94abb4f6728e1af9c42b6a6a8f5b6183",
+        "original_sha256": "8c83e5a0862f42fa96794f3146627898c183d25b9746ff938505ac69928bc339",
+        "origin": "generated",
+        "attempt_id": "PS21_1"
+      }
+    },
+    {
+      "style_id": "PS21",
+      "attempt_id": "PS21_probe",
+      "role": "subject_swap_test",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:45:49.905Z",
+      "returned_at_utc": "2026-11-29T01:46:09.415Z",
+      "prompt": "Subject: One pressed fern frond and two grass seed heads photographed as physical specimens on cotton paper.\nStyle: Lay out botanical specimens flat as a cyanotype contact print. Use a deep Prussian-blue field, paper-white where light is blocked and pale blue where thin tissue transmits light. Keep contact edges sharp and soften only lifted surfaces.\nOptions: Portrait 4:5. Place the specimens apart, leaving a generous blue field.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "quality/PS21_alternate.webp",
+        "width": 1122,
+        "height": 1402,
+        "format": "WEBP",
+        "sha256": "69c31eb18e913e0d1a957c72ee523a27797ff3bd6f102d1a4bc4a3c02d382f01",
+        "original_sha256": "6b6f0ff265824a96761b61b01ca45be84c06ac2d23f32f4dd227a5a18400bf20"
+      },
+      "review": {
+        "prompt_language": "en",
+        "subject_change_ja": "海藻と花弁 → シダとイネ科の穂",
+        "finding_ja": "濃い青地、枝分かれの輪郭、薄い組織の淡青が残る。",
+        "status": "pass"
+      }
+    },
+    {
+      "style_id": "PS22",
+      "attempt_id": "PS22_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:11.452Z",
+      "returned_at_utc": "2026-11-29T01:46:57.338Z",
+      "prompt": "Vertical 4:5 wet-plate collodion photographic portrait, an older male book restorer looking into the camera for a sustained exposure at the window of his workshop. Head and shoulders upright, pose supported by a quiet high-backed chair, hands at rest. Blue-sensitive response darkens warm freckles and gives the skin unusual tonal detail; glass-plate edges show small streaks and silver irregularities. Center-focused detail, slight optical softness away from the face, muted silver-chocolate black and white and directional daylight. A credible historical photographic process applied to one timeless person. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS22.webp",
+        "width": 1122,
+        "height": 1402,
+        "format": "WEBP",
+        "sha256": "47240966e86ae9ac2c5912df14ed9614fdb475d7d96956e205e250add70d804b",
+        "original_sha256": "ee441569e149f5e88dbb32b276de9a4caf7135aa98d38f0894fe389b637ea9a5",
+        "origin": "generated",
+        "attempt_id": "PS22_1"
+      }
+    },
+    {
+      "style_id": "PS23",
+      "attempt_id": "PS23_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:11.452Z",
+      "returned_at_utc": "2026-11-29T01:43:43.534Z",
+      "prompt": "Horizontal 3:2 black-and-white near-infrared landscape photograph with realistic Wood effect. Sunlit line of three mature willows leaning over the near edge of a deep, calm lake at midday. Their leaves reflect near-infrared in brilliant detailed white, the open sky and water render charcoal, pale clouds separate above with sunlit trunk surfaces retaining plausible gray. Framing from the shore with a small reed foreground and curved dark shoreline. Use fine photographic detail, no frosted branches, a credible strong daylight shadow direction. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS23.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "8e3caae4182d0ed2ff5719497f720716015fe3eca0924f2cef0c63326d106c6a",
+        "original_sha256": "97a7dc8e3e12c9d88d962a662611030a09230206b577783940e81fc6f71a6d95",
+        "origin": "generated",
+        "attempt_id": "PS23_1"
+      }
+    },
+    {
+      "style_id": "PS24",
+      "attempt_id": "PS24_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:11.452Z",
+      "returned_at_utc": "2026-11-29T01:43:58.830Z",
+      "prompt": "Vertical 4:5 abstract color photograph using intentional vertical camera movement during a slow exposure. A sparse autumn birch grove with warm golden foliage and black-white trunks is pulled straight up along one dominant axis. Retain two partially recognizable dark trunks and a soft olive ground line, let the rest of the amber and gray merge at boundaries into physically continuous vertical exposure smears. Rich photographic texture, clean spacious rhythm, occasional tiny optical variations, no painted brush texture and no independently sharp foreground subject. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS24.webp",
+        "width": 1122,
+        "height": 1402,
+        "format": "WEBP",
+        "sha256": "27cbf5ee619b6b9733895a395c2e7c3b9c782368d9afda8b454ea2192511ffeb",
+        "original_sha256": "1588065503a1046fb6a67b08feb4e66c8bab5f64bb4cc28379c828bb3e74f590",
+        "origin": "generated",
+        "attempt_id": "PS24_1"
+      }
+    },
+    {
+      "style_id": "PS25",
+      "attempt_id": "PS25_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:11.452Z",
+      "returned_at_utc": "2026-11-29T01:43:19.752Z",
+      "prompt": "Vertical 4:5 optical silhouette double exposure on monochrome film. A recognizable sharply edged profile of an adult woman facing left provides the first exposure; fine backlit wild grasses on a sloping field form a separately readable second exposure mainly inside the dark profile, fading gently upward near the forehead. Face outline remains intact and a quiet unexposed off-white field surrounds it. Preserve the bright-on-dark layering logic of a true in-camera exposure, silver grain, calm negative space and clear differentiation of the two exposures. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS25.webp",
+        "width": 1122,
+        "height": 1402,
+        "format": "WEBP",
+        "sha256": "38f6973c8af4bcbc35fcadfb9ca4d542b2c31dfc8bb71e071688625bf611dc29",
+        "original_sha256": "b78e5845faffe772ac300497da7b87edefc5f146d12b5e89901b332048b2f4dd",
+        "origin": "generated",
+        "attempt_id": "PS25_1"
+      }
+    },
+    {
+      "style_id": "PS26",
+      "attempt_id": "PS26_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:14.441Z",
+      "returned_at_utc": "2026-11-29T01:43:38.867Z",
+      "prompt": "Horizontal 3:2 nighttime long exposure light-painting photograph in a real dark stone railway arch with damp flagstones. A single portable warm white light was moved to make one continuous elliptical ribbon suspended through the center of the arch, receding convincingly in perspective. A faint warm bounce illuminates the wet floor and selected stone edges, while the outer tunnel stays nearly black. Tripod-stable crisp stonework, realistic light gradients and subtle haze; one deliberate unbroken trajectory, no fantasy glow or visible person drawing it. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS26.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "31a84ad572f797d238a3816bad66cde9970929efd2e2a589c9c3eff8cf0b2b3f",
+        "original_sha256": "030d79918efbcaa1ffebe9ef93c1a2d660359dfc7a8a6abf1cda2039dca4a075",
+        "origin": "generated",
+        "attempt_id": "PS26_1"
+      }
+    },
+    {
+      "style_id": "PS27",
+      "attempt_id": "PS27_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:14.442Z",
+      "returned_at_utc": "2026-11-29T01:44:02.141Z",
+      "prompt": "Horizontal 3:2 full-frame 8 mm fisheye action photograph taken close to ground on the inner slope of a concrete skate bowl. An adult skateboarder makes a fast low carve a short distance from the lens. The near wheel and shoe are large, shoulders and two arms remain anatomically clear, the bowl coping and fence arc around the full frame, surrounding skatepark remains legible to the edges. Fast shutter, direct late daylight, distinct shadow, physically plausible contact and foreshortening, exuberant documentary energy. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS27.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "b7b9094b5a00dd3b79ad69a3baa3485862f536de0f8403d2bcca6d1cced5ea92",
+        "original_sha256": "3f602f61f7eefc5308268b3ddb959a5f32c7e1961e2fa3b6faa8f684e759bafd",
+        "origin": "generated",
+        "attempt_id": "PS27_1"
+      }
+    },
+    {
+      "style_id": "PS28",
+      "attempt_id": "PS28_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:14.442Z",
+      "returned_at_utc": "2026-11-29T01:44:20.958Z",
+      "prompt": "Horizontal 3:2 genuine panning motion sports photograph, a women’s track cyclist in teal flying around the near bank of an indoor wooden velodrome. Camera tracks the rider smoothly through a 1/40-second exposure. Helmet, face, shoulder and upper frame have a recognizable crisp core, spokes blur rotationally and boards, color barriers and distant benches sweep into continuous parallel directional streaks. Body leaning credibly, with track geometry sensible. Give the right side room for forward movement. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS28.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "e59fc57ff5fde9f715909499956929922486f8f8ba4d9f582a6e95336b91520b",
+        "original_sha256": "f2551a536d9c6f61337062de2f00a7c7170a150e785e0a5a49fd045a4f517599",
+        "origin": "generated",
+        "attempt_id": "PS28_1"
+      }
+    },
+    {
+      "style_id": "PS28",
+      "attempt_id": "PS28_probe",
+      "role": "subject_swap_test",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:45:49.905Z",
+      "returned_at_utc": "2026-11-29T01:46:29.160Z",
+      "prompt": "Subject（被写体・場面）: 砂場に向かって画面を横切る走り幅跳びの成人選手。観客席の色の帯と陸上競技場。\nStyle（表現）: カメラが移動主体を追う流し撮り。主体の芯に読み取れる輪郭を残し、背景は移動と同じ軸の平行な帯に流す。車輪など主体内に固有の運動があれば局所的にぼかし、進行先へ余白を置く。\nOptions（任意）: 横位置3:2。進行方向に余白を置く。",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "quality/PS28_alternate.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "d1cb056f39da8d7486dba6eb6626496397b42fd002c646f91fe3b150b3436fd4",
+        "original_sha256": "f50f87877d97dfe5e86177086629d74def076215f804864b922bd12225cc88ac"
+      },
+      "review": {
+        "prompt_language": "ja",
+        "subject_change_ja": "トラック自転車 → 走り幅跳びの選手",
+        "finding_ja": "選手の芯と水平に流れる客席が分かれ、進行先に余白がある。",
+        "status": "pass"
+      }
+    },
+    {
+      "style_id": "PS29",
+      "attempt_id": "PS29_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:14.442Z",
+      "returned_at_utc": "2026-11-29T01:46:10.028Z",
+      "prompt": "Horizontal 3:2 ultra-short flash photograph in a controlled studio. At the instant of impact one drop into a shallow plate of deep berry-colored liquid lifts a pink crown just above the reflective surface. Isolated small individual droplets alongside the crown appear perfectly sharp with real surface tension; a restrained aqua sidelight and white rim light reveal translucent membrane thickness. Near-black seamless field, low macro camera, believable scale, one sharply resolved instant of motion, generous clear space around it. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS29.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "3d3ca211879e093338b30a067d8310ce360191ba1bcfee1f88439350325c4e2a",
+        "original_sha256": "f91c1fe7292e151a7e9be16982defedd3445177785572c32a90bb8e1de196708",
+        "origin": "generated",
+        "attempt_id": "PS29_1"
+      }
+    },
+    {
+      "style_id": "PS30",
+      "attempt_id": "PS30_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:14.442Z",
+      "returned_at_utc": "2026-11-29T01:45:52.301Z",
+      "prompt": "Landscape 4:3 high-magnification focus-stacked macro photograph of a blue-green damselfly’s face resting on a twig, from slightly below eye level and at a three-quarter angle. Show orderly repeated facets on one near compound eye, the junction of chitin plates and sparse fine sensory hairs all in crisp focus across several millimeters of depth. Fine regular natural structure, broad diffuse light retains relief and muted iridescence. The farther background is smooth charcoal olive, tiny twig cues for context, no stacking halos or fabricated extra limbs. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS30.webp",
+        "width": 1448,
+        "height": 1086,
+        "format": "WEBP",
+        "sha256": "5340f09fda4e83a0111230bbf30970e18d691380760a5ce8b3ed4e88193dcb16",
+        "original_sha256": "d0dbed25e91d3f65f9b92c93e3791370388cae3e2455c4ac6e2a7909765e4939",
+        "origin": "generated",
+        "attempt_id": "PS30_1"
+      }
+    },
+    {
+      "style_id": "PS31",
+      "attempt_id": "PS31_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:14.442Z",
+      "returned_at_utc": "2026-11-29T01:45:15.818Z",
+      "prompt": "Vertical 4:5 photographic shallow-depth-of-field night study. A single wet copper gingko leaf on a wrought-iron rail is sharply rendered along one narrow focus plane, its far portions melt gradually into softness. A much farther park promenade breaks into large round cream, gold and dull green bokeh discs from true point lights, with intermediate soft layers of foliage. Use an 85 mm f/1.2 wide-open optical look and generous subject-to-background separation. Keep the main leaf understated, retain real specular droplets and avoid digital halo artifacts. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS31.webp",
+        "width": 1122,
+        "height": 1402,
+        "format": "WEBP",
+        "sha256": "39de06b5aa74928ae87c31c06778bea7633df94c4afef8b6659dd1e42d2f1cfd",
+        "original_sha256": "08ad967ef474bbdf2e3c14a3f92ade737ef0bda3efd949d80aa819a1bcae874a",
+        "origin": "generated",
+        "attempt_id": "PS31_1"
+      }
+    },
+    {
+      "style_id": "PS32",
+      "attempt_id": "PS32_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:14.442Z",
+      "returned_at_utc": "2026-11-29T01:43:20.610Z",
+      "prompt": "Vertical 4:5 full-body location couture editorial photograph on the floor of a decommissioned hydroelectric turbine hall. A tall adult model wears a sculptural warm ivory coat with one broad folded arm and a sweeping curved hem that answers the gigantic dark turbine casing and the arc of pipes behind it. Retain cloth weight, precise tailoring and an unobstructed garment silhouette. Shot slightly low, directional daylight from factory clerestories, stone-gray and copper location tones, the historic structure still convincing and massive. Editorial poise without costume fantasy. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS32.webp",
+        "width": 1122,
+        "height": 1402,
+        "format": "WEBP",
+        "sha256": "9f734e6561061259d919453a21bd7a6b54ca7201eafb2a8c0cf51ea456ae516d",
+        "original_sha256": "ff3502e7098e6c0f3976206e2d21abe399f15e512e8f3d6c111d1d0ce062409f",
+        "origin": "generated",
+        "attempt_id": "PS32_1"
+      }
+    },
+    {
+      "style_id": "PS33",
+      "attempt_id": "PS33_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:14.442Z",
+      "returned_at_utc": "2026-11-29T01:45:30.603Z",
+      "prompt": "Vertical 4:5 low-key black-and-white studio portrait of an older woman with short gray hair in a deep plain charcoal jacket. A small directional softbox high camera left carves the lit temple and her relaxed hand; the turn of the cheek recedes through shadow, with just enough separation on the shoulder to describe volume. Seamless near-black studio backdrop and restrained silver grays, visible natural skin and fine hair. At rest in a quiet three-quarter pose, medium close 85 mm studio viewpoint with a calmly deliberate gaze. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS33.webp",
+        "width": 1122,
+        "height": 1402,
+        "format": "WEBP",
+        "sha256": "398b0b7ccb8da5142f9c11e23528426a9c4507048a77d2de28e98df694a1c07e",
+        "original_sha256": "deaa7a00b12cf0fd46cca201fcc84f38f9e0acfc2e3a7ba775321b2cc4d99ca0",
+        "origin": "generated",
+        "attempt_id": "PS33_1"
+      }
+    },
+    {
+      "style_id": "PS34",
+      "attempt_id": "PS34_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:14.442Z",
+      "returned_at_utc": "2026-11-29T01:47:10.087Z",
+      "prompt": "Vertical 4:5 fairytale fashion editorial photographed on an unmistakably physical stage set. An adult model in a sculptural saffron dress stands inside an enormous folded-paper lantern, with smaller hanging lanterns and painted roll-paper scenery suggesting an indoor grove. Keep visible paper folds, cloth seams, subtle floor shadows, a full-body garment silhouette and a consistent practical lighting design. Unexpected scale creates the fable, in watermelon and honey hues against chalky pale green. Editorial photograph with tangible irregularity and no illustration treatment. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS34.webp",
+        "width": 1122,
+        "height": 1402,
+        "format": "WEBP",
+        "sha256": "defb429696045ba11c5345235b17172ea38ce31a0e1069a41ed01b217a49e420",
+        "original_sha256": "df708f6c93e8a8e773092d76bfca7e666a9ecefc031a3524a2ea8b3198332e31",
+        "origin": "generated",
+        "attempt_id": "PS34_1"
+      }
+    },
+    {
+      "style_id": "PS35",
+      "attempt_id": "PS35_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:14.442Z",
+      "returned_at_utc": "2026-11-29T01:42:42.255Z",
+      "prompt": "Vertical 4:5 grunge fashion editorial photograph in a cramped rehearsal-room kitchenette. An adult model in a faded overlarge striped top, creased gray skirt over ripped tights and thoroughly scuffed boots perches with an elbow on the scratched counter, looking away as if caught mid-conversation. Available fluorescent mixed with window light, textured walls and lived-in edges, 35 mm handheld proximity, muted colors and moderate grain. Let posture and worn fabric direct the frame, keep candid imperfections and show enough of the outfit to make it legible. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS35.webp",
+        "width": 1122,
+        "height": 1402,
+        "format": "WEBP",
+        "sha256": "90e2957b8ba8db0f95f6097dd0af624eff8bb339fd79738dc8984ba339cbd790",
+        "original_sha256": "6d84c159efd54d72d90983ea15a2c6e4fad4859b12d68fd29e91a3c353a3fcb1",
+        "origin": "generated",
+        "attempt_id": "PS35_1"
+      }
+    },
+    {
+      "style_id": "PS36",
+      "attempt_id": "PS36_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:14.442Z",
+      "returned_at_utc": "2026-11-29T01:47:34.582Z",
+      "prompt": "Vertical 4:5 pastel studio beauty editorial with very high key outside a few soft facial shadows. Tight head and shoulders of an adult East Asian woman with a closed-lip expression and a subtle chin tilt; lilac eyelid line and peach blush repeat gently in a powder-lilac seamless backdrop and a pale blue collar. Makeup edges and natural pores remain resolved, soft wrap from large frontal diffusers, delicate white highlights in skin and eyes and near shadowless integration of pastel colors. Modern beauty photograph, precise and light without waxy retouching. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS36.webp",
+        "width": 1122,
+        "height": 1402,
+        "format": "WEBP",
+        "sha256": "55791184b998ccea8f75a7e9e2c02824a62ea245082f0d8e699e2dde231ed724",
+        "original_sha256": "0ff07095c8f57290db592bfa09eda4282b84eeade75e8d4c9877d662cd9d87a5",
+        "origin": "generated",
+        "attempt_id": "PS36_1"
+      }
+    },
+    {
+      "style_id": "PS37",
+      "attempt_id": "PS37_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:14.442Z",
+      "returned_at_utc": "2026-11-29T01:46:45.134Z",
+      "prompt": "Horizontal 3:2 environmental portrait of a handmade-globe maker in her modest workshop, seated on one edge of the frame and looking calmly toward the lens. Unfinished paper sphere on a stand, curved gores pinned to the wall without readable print, and tools in regular use build a visual route from her hands through the room. Ordinary soft daylight consistent across space, 35 mm composition with the person relatively small yet clearly related to her work; believable proportions, quiet subdued colors and depth through visibly associated objects. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS37.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "f56b00361792ffc7a1996d784b5cc22139bbf4bf18103b72847799da77f4eb03",
+        "original_sha256": "cc6ba6001d07ea1e77e6556c05efc68519a54c9eae179709f208f318475c91ff",
+        "origin": "generated",
+        "attempt_id": "PS37_1"
+      }
+    },
+    {
+      "style_id": "PS38",
+      "attempt_id": "PS38_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:14.442Z",
+      "returned_at_utc": "2026-11-29T01:44:53.130Z",
+      "prompt": "Horizontal 3:2 candid color photo at a neighborhood social swing dance in a small community hall. At center two adult partners in everyday clothes trade a spontaneous turn; one has a clearly grounded foot and the other steps out. Include full feet and two watchers at the wall who clap back or copy the gesture, all at coherent conversational distances. A mix of warm ceiling light and dusk windows, documentary 28 mm view from a bystander, slight movement in hems, skin tones believable and faces not posed for the camera. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS38.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "5f3200f0f4021c95b8e97894c717beeeeb3a15d1941b52c08aed7f1bb9902fb1",
+        "original_sha256": "c6a08bead103f0b38e90cc98799b3b3a48975962cc63beedabfc9102cb2ed7ab",
+        "origin": "generated",
+        "attempt_id": "PS38_1"
+      }
+    },
+    {
+      "style_id": "PS39",
+      "attempt_id": "PS39_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:17.711Z",
+      "returned_at_utc": "2026-11-29T01:45:51.163Z",
+      "prompt": "Vertical 4:5 luxury studio product photograph of a plain deep cobalt blue handblown glass carafe with a low black polished pedestal. Design its outline with two intentionally narrow stripbox reflections of different intensity, a cool side transmission along its thick rim and a short natural mirror reflection at the foot; render accurate wall thickness, crisp controlled edges and subtle glass imperfections. Sparse black-to-ink backdrop with no visual noise. Slight three-quarter viewpoint, no label or decorative type, elegant material separation through actual specularity. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS39.webp",
+        "width": 1122,
+        "height": 1402,
+        "format": "WEBP",
+        "sha256": "eefcd2098ecee92ffa7f49af097ec2558c33dedaf2f6eac174ffc9a258cda68d",
+        "original_sha256": "06c66bc453355fa6770df51f21d4f8f78c8e3587112fcc36e63ab1468a6aa276",
+        "origin": "generated",
+        "attempt_id": "PS39_1"
+      }
+    },
+    {
+      "style_id": "PS40",
+      "attempt_id": "PS40_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:17.711Z",
+      "returned_at_utc": "2026-11-29T01:44:16.123Z",
+      "prompt": "Horizontal 3:2 dark food still life, a cut wedge of bitter chocolate tart and its imperfect flaked edge exposed on an old matte black ceramic plate. A low narrow beam of soft daylight grazes the broken crust, dense ganache and sifted cocoa. Muted rust-brown linen almost disappears into the shadows, two informal crumbs remain near the focal edge, with off-axis room for the black table. Medium-close three-quarter angle; photographic shallow shadows that still describe layers, realistic food surface and deep quiet color. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS40.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "282087eb86de0b9f27e8331271b9b9ce9d55f4a491037cf5118c8423560e1bf5",
+        "original_sha256": "f48b082ceae78ac537bfa1ca53471934eae196d4b04ff556a5e452af2ca599a3",
+        "origin": "generated",
+        "attempt_id": "PS40_1"
+      }
+    },
+    {
+      "style_id": "PS41",
+      "attempt_id": "PS41_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:17.711Z",
+      "returned_at_utc": "2026-11-29T01:46:28.668Z",
+      "prompt": "Horizontal 3:2 observational New Topographics photograph of a dry valley subdivided by a fenced distribution warehouse and its service road. Show how the measured bend of the road and a row of roofs meet the gently eroded low hills. Eye-level static view, flattened off-white overcast daylight, restrained neutral color, foreground boundary legible, no grand sunset or sweeping dramatization. The landscape appears specific through ordinary marks like tire wear, gravel and drainage, with strict horizontal architectural lines. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS41.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "2a26b06b3025b5d7eaf5b4419d701400626ce053a3625b540c4ec150b87b9b8c",
+        "original_sha256": "fe69e4a3741731d807713bbe15c1e6c2b0ae9f0aa1065fbe914ba3a5caf7e098",
+        "origin": "generated",
+        "attempt_id": "PS41_1"
+      }
+    },
+    {
+      "style_id": "PS42",
+      "attempt_id": "PS42_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:17.711Z",
+      "returned_at_utc": "2026-11-29T01:43:14.832Z",
+      "prompt": "One finished photographic typology artwork, landscape 3:2, an exactly aligned 3-column by 2-row grid of six equally sized frontal black-and-white photographic studies with thin neutral separators. Show exactly six different small industrial water towers, each in its own pane, distinctly different tank and support designs, equal apparent size, same eye-level camera height and clear verticals, comparable pale overcast skies and flat daylight. Preserve subtle site-specific terrain across all six. Consistent distance, focus and gray balance make the differences immediately comparable. No numbers or labels anywhere. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS42.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "0d88015467748659047fa25f7675644113ce72be951bdc469cc967ea83828bd2",
+        "original_sha256": "9ea6d6d2c28face1fb0134c165252559c6fff4e303564bea65805a16dfab9422",
+        "origin": "generated",
+        "attempt_id": "PS42_1"
+      }
+    },
+    {
+      "style_id": "PS42",
+      "attempt_id": "PS42_probe",
+      "role": "subject_swap_test",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:45:49.905Z",
+      "returned_at_utc": "2026-11-29T01:47:22.220Z",
+      "prompt": "Subject: Shelters at six rural bus stops in different small towns, each without people and made from a different material or design.\nStyle: Make one photographic typology grid of several subjects of the same type or function. Match camera height, frontality, distance, light and background tone across cells so differences in form and use become immediately readable.\nOptions: Landscape 3:2. Exactly six cells in 3 columns and 2 rows, level and evenly lit. No labels.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "quality/PS42_alternate.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "3d598931b84b8bb0100cdcd2cc79c05292a68c7fffba5691b27c2778d23bff0c",
+        "original_sha256": "79d311f8a70438c26d9a57eb7f03ae24d7960183c38b79c3c80eaab3d7e9c5c4"
+      },
+      "review": {
+        "prompt_language": "en",
+        "subject_change_ja": "給水塔 → バス停の待合所",
+        "finding_ja": "異なる六種類が同じ高さの正面像と3列×2行の配置で比較できる。色は汎用版の指定に従い自由。",
+        "status": "pass"
+      }
+    },
+    {
+      "style_id": "PS43",
+      "attempt_id": "PS43_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:17.711Z",
+      "returned_at_utc": "2026-11-29T01:42:43.238Z",
+      "prompt": "Vertical 4:5 rigorously straight axial-symmetry architectural photograph of a historic reading room from the center of its central aisle. Two ranks of rich walnut shelves, equally spaced amber reading lamps and the segmented vaulted ceiling all repeat toward one central vanishing point, with balanced illumination on both sides. Use a leveled shift-lens camera with clean verticals, deep focus, warm material color and carefully contained highlights. Keep architectural ornament believable, with no people, no tilted lines and complete bilateral framing. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS43.webp",
+        "width": 1122,
+        "height": 1402,
+        "format": "WEBP",
+        "sha256": "78b6533adbd69db64ea2303ef023d4f35587487afd41a89549698df1a892f282",
+        "original_sha256": "1092fd0cdc83946547de0b41a967d608b2ffe706500f852debec494a8166b092",
+        "origin": "generated",
+        "attempt_id": "PS43_1"
+      }
+    },
+    {
+      "style_id": "PS44",
+      "attempt_id": "PS44_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:17.711Z",
+      "returned_at_utc": "2026-11-29T01:46:06.937Z",
+      "prompt": "Horizontal 3:2 fine-art black-and-white long-exposure waterscape, one low narrow stone breakwater enters from far left and ends before the middle of a broad foggy sea. Crisply resolved stone edges from a stable camera, visible rock texture isolated against water smoothed by a long exposure into a flat silver surface. Very faint horizon merging into light gray sky, generous unbroken negative space and spare tonal steps. The water and sky stay atmospheric and the composition rests on one quiet line. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS44.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "4948a7274d7b322ae4d254a222c1e3fc024fbaf79172252586219910ef9dc864",
+        "original_sha256": "1d04dcca3b3a8004e5c2bb81a63125ff161d721fc12d71be89c464b9b45ad322",
+        "origin": "generated",
+        "attempt_id": "PS44_1"
+      }
+    },
+    {
+      "style_id": "PS45",
+      "attempt_id": "PS45_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:17.711Z",
+      "returned_at_utc": "2026-11-29T01:45:35.006Z",
+      "prompt": "Horizontal 3:2 entirely top-down photographic aerial of coastal salt evaporation ponds, camera axis perpendicular to the flat land. Irregular geometric cells in dusty rose, terracotta, pale teal and chalk are edged by physically plausible earthen levees. Include a tiny realistic pale maintenance vehicle on one road for scale and faint wind textures in the water. Show photographic mineral variation at close inspection. No horizon, no perspective tilt, midday natural light, clean visual geometry and restrained contrast. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS45.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "86f69d952885d5dbf5ecae4d02bdd741bb79de018f700995475799e9cc8dc8b4",
+        "original_sha256": "d2e5c12eea09b0f183ea36d193376bcc528a671e58fcd92a80d1b9c3586f3d7d",
+        "origin": "generated",
+        "attempt_id": "PS45_1"
+      }
+    },
+    {
+      "style_id": "PS46",
+      "attempt_id": "PS46_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:17.711Z",
+      "returned_at_utc": "2026-11-29T01:43:59.677Z",
+      "prompt": "Horizontal 3:2 over-under photograph shot with a large dome port at the literal waterline on a clear tropical morning. Above the continuous mildly wavy dividing line, a low rocky islet and soft cumulus sit in luminous air. Below it a few silver fish and one realistic coral head recede into transparent green-blue water, with light caustics visible on shallow sand. Keep realistic refraction at the fluid boundary, distinct ambient light above and below and coherent scale; one photographed space, naturally balanced exposure. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS46.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "e60aab087088ef3246b003d30bfaf6dff62a48eb8e18e4c8b3bf0999e10e9c62",
+        "original_sha256": "6425bef00fd171a7edda2fb31921db77b2f739d0101f891e135547d9d036cb9b",
+        "origin": "generated",
+        "attempt_id": "PS46_1"
+      }
+    },
+    {
+      "style_id": "PS47",
+      "attempt_id": "PS47_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:17.711Z",
+      "returned_at_utc": "2026-11-29T01:43:38.526Z",
+      "prompt": "Vertical 4:5 nightscape astrophotography from a rocky desert. A dark sandstone arch sits low in the composition over frosty gravel; the diffuse Milky Way passes diagonally through the opening and continues into the upper sky. Individual point stars across the frame, plausible weak warm airglow near horizon, soft details on ground from minimal ambient light and naturally much darker earth. Balanced long-exposure camera color, physically plausible sky distribution, no huge celestial bodies, no cartoon nebula, sharp rock edges. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS47.webp",
+        "width": 1122,
+        "height": 1402,
+        "format": "WEBP",
+        "sha256": "80ec41c07ca99cfa64f2cc840c118c7121d3ba1617974a2b6967619b728b812f",
+        "original_sha256": "e2383e2bdb146c7310e91db3d76a1c0aaa68a13a2f1b42070b2f305140cec941",
+        "origin": "generated",
+        "attempt_id": "PS47_1"
+      }
+    },
+    {
+      "style_id": "PS48",
+      "attempt_id": "PS48_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:17.711Z",
+      "returned_at_utc": "2026-11-29T01:44:35.542Z",
+      "prompt": "Horizontal 3:2 liminal-space interior photograph of an ordinary early-2000s shopping center landing after closing. Empty vinyl-floored passage, inactive escalator on one side, repeating blank shop fronts and faint rectangular light reflected in the rail. The normal overhead fluorescent ceiling fixtures are still on, giving cool slightly green ambient light. Unobstructed path meant for people, small floor scuffs and a muted utilitarian wall, quiet centered eye-height snapshot, familiar plausible public interior and no people or theatrical distress. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS48.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "3524ae7b7814621242a8c85a70dc3da38fb17bba0d1258c8e66881d5e7f34467",
+        "original_sha256": "b5c2e59df223eb5b2f39e6c7e406742f9808353d3d65575c648d29342f6762b5",
+        "origin": "generated",
+        "attempt_id": "PS48_1"
+      }
+    },
+    {
+      "style_id": "PS49",
+      "attempt_id": "PS49_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:17.711Z",
+      "returned_at_utc": "2026-11-29T01:47:04.603Z",
+      "prompt": "Horizontal 3:2 staged cinematic tableau at the end of service inside a municipal indoor pool. An attendant at the far end stops mid-stride, looking across the lane toward a lone empty child-sized pair of flip-flops neatly set on the near diving platform. No child is present. A sliver of amber service-room light, teal light reflected from the pool and one overhead neutral fixture create separate readable light fields. Arrange foreground clue, person and distant exit as a tense triangle, with a wide deliberate fixed frame and precise photographic detail in every zone. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS49.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "b056855077da178606616753faa586fb94ab90525b67075dc14342c12afc1f8e",
+        "original_sha256": "860ae9006ffc4b82d8c8c3106fc426abaa928530ec1e07aca5e0ceaff6e16ce3",
+        "origin": "generated",
+        "attempt_id": "PS49_1"
+      }
+    },
+    {
+      "style_id": "PS50",
+      "attempt_id": "PS50_1",
+      "role": "representative",
+      "tool": "OpenAI ImageGen",
+      "requested_at_utc": "2026-11-29T01:42:17.711Z",
+      "returned_at_utc": "2026-11-29T01:44:59.715Z",
+      "prompt": "Horizontal 3:2 high oblique photograph from a pedestrian bridge above a real coastal tram interchange with an orange tram, tiny passengers and neat roadside trees. A narrowly tilted plane of sharp focus runs across the front of the tram and one nearby crossing, both the closer foreground and distant upper city gaining rapid optical blur. Readily identifiable scale markers, clear hard miniature-like afternoon shadows, modest saturation, coherent road geometry and plausible photographic blur. Real urban scene that looks model-sized through the optical tilt effect. A single finished photography artwork. No lettering, watermarks, captions or presentation mockup.",
+      "reference_images": [],
+      "state": "accepted",
+      "image": {
+        "path": "images/PS50.webp",
+        "width": 1536,
+        "height": 1024,
+        "format": "WEBP",
+        "sha256": "36209f477fb24002cde6ff1813e7782e4f5f6b75f8eb9bc18040153c0404bd6b",
+        "original_sha256": "1dccc0b4980e9a5c69cac26331d688d2a59f8a917f6284263e2cce0b8b510ec0",
+        "origin": "generated",
+        "attempt_id": "PS50_1"
+      }
+    }
+  ]
+}

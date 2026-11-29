@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1c3039">
+  <meta name="description" content="50種類の写真スタイルを作例から選び、自分の被写体で日英の画像生成プロンプトを作れる写真図鑑。">
+  <title>Photography Style Atlas 50 — 写真スタイルのプロンプト図鑑</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <span class="wordmark" lang="en">Photography Style <em>Atlas 50</em></span>
+      <a href="https://aokikenichi.github.io/art-style-atlas/versions/v1.0/">Art Style Atlas（絵画版）</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>写真スタイルを選んで、<br>撮りたいものを自由に。</h1>
+        <p>50の写真表現を作例から探し、好きなスタイルと自分の被写体を組み合わせて、画像生成プロンプトを作れます。</p>
+      </div>
+      <a class="button button-light" href="#workspace">プロンプトを作る</a>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <section class="gallery" aria-labelledby="gallery-title">
+      <div class="gallery-heading">
+        <h2 id="gallery-title">写真スタイルを選ぶ</h2>
+        <p>代表写真はすべてAIで生成した作例です。</p>
+      </div>
+      <div class="filter-bar">
+        <input id="search" type="search" aria-label="写真スタイルを検索" placeholder="名前・特徴から検索（例：モノクロ・neon）">
+        <span id="count" class="count" role="status"></span>
+      </div>
+      <div id="categories" class="categories" role="group" aria-label="写真スタイルのカテゴリ"></div>
+      <div id="styles" class="styles" role="group" aria-label="写真スタイルの選択"></div>
+      <p id="gallery-message" class="gallery-message" role="status">写真スタイルを読み込んでいます。</p>
+    </section>
+
+    <section class="workspace" id="workspace" aria-label="プロンプトを作る" tabindex="-1" hidden>
+      <div class="panel">
+        <div class="panel-heading">
+          <h2>撮りたい内容</h2>
+          <button class="button button-small" type="button" id="example">このスタイルの使用例を入力</button>
+        </div>
+        <form id="prompt-form" class="fields">
+          <label>主題・場面 <small>（必須）</small>
+            <textarea id="subject" name="subject" required placeholder="例：雨上がりの早朝、商店街を歩く犬"></textarea>
+          </label>
+          <div class="field-pair">
+            <label>用途
+              <select id="usage" name="usage">
+                <option value="">指定しない</option>
+                <option value="photo">一枚の写真</option>
+                <option value="poster">ポスター</option>
+                <option value="cover">表紙</option>
+                <option value="sns">SNS投稿画像</option>
+                <option value="slide">スライド表紙</option>
+              </select>
+            </label>
+            <label>画面比率
+              <select id="ratio" name="ratio">
+                <option value="">指定しない</option>
+                <option value="1:1">正方形（1:1）</option>
+                <option value="3:2">横長（3:2）</option>
+                <option value="16:9">横長（16:9）</option>
+                <option value="3:4">縦長（3:4）</option>
+                <option value="4:5">縦長（4:5）</option>
+                <option value="9:16">縦長（9:16）</option>
+              </select>
+            </label>
+          </div>
+          <label>構図
+            <select id="composition" name="composition">
+              <option value="">指定しない</option>
+              <option value="center">中央配置</option>
+              <option value="thirds">三分割構図</option>
+              <option value="symmetry">左右対称</option>
+              <option value="negative-space">余白を広くとる</option>
+            </select>
+          </label>
+          <label>入れたい文字（タイトル） <small>（任意）</small>
+            <input id="title" name="title" type="text" placeholder="例：NIGHT WALK" autocomplete="off">
+          </label>
+          <label>サブタイトル・キャッチコピー <small>（任意）</small>
+            <input id="subtitle" name="subtitle" type="text" autocomplete="off">
+          </label>
+          <label>追加の指定 <small>（任意）</small>
+            <textarea id="extra" name="extra" placeholder="例：カメラは地面に近い高さから"></textarea>
+          </label>
+        </form>
+      </div>
+
+      <div class="panel">
+        <div class="panel-heading">
+          <h2>プロンプト</h2>
+          <div class="language" role="group" aria-label="プロンプトの言語">
+            <button class="button button-small" type="button" data-language="ja" aria-pressed="true">日本語</button>
+            <button class="button button-small" type="button" data-language="en" aria-pressed="false" lang="en">English</button>
+          </div>
+        </div>
+        <div class="style-module">
+          <p class="module-label">汎用Styleプロンプトの表現部分</p>
+          <h3 id="selected-title"></h3>
+          <p id="style-block"></p>
+        </div>
+        <label for="result">生成プロンプト</label>
+        <textarea class="result" id="result" readonly spellcheck="false"></textarea>
+        <div class="actions">
+          <button class="button button-primary" type="button" id="copy" disabled>プロンプトをコピー</button>
+          <button class="button" type="button" id="reset">入力をリセット</button>
+        </div>
+        <p id="copy-status" class="copy-status" role="status"></p>
+        <p class="language-note">言語を切り替えても、入力した内容は原文のまま使われます。</p>
+        <button class="text-button" id="show-original" type="button" aria-haspopup="dialog">代表写真の生成プロンプトを見る</button>
+      </div>
+    </section>
+
+    <noscript><p>写真一覧とプロンプト作成を使うにはJavaScriptを有効にしてください。</p></noscript>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span lang="en">Photography Style Atlas 50 · v1.0</span>
+      <a href="../../../">Art Style Atlas シリーズトップ</a>
+      <a href="#gallery-title">写真一覧に戻る</a>
+    </div>
+  </footer>
+
+  <dialog id="style-dialog" aria-labelledby="detail-title" class="dialog">
+    <div class="dialog-header">
+      <div>
+        <p id="detail-category" class="detail-category"></p>
+        <h2 id="detail-title"></h2>
+        <p id="detail-en" class="detail-en" lang="en"></p>
+      </div>
+      <form method="dialog"><button class="button button-small" type="submit" autofocus>閉じる</button></form>
+    </div>
+    <div class="detail-layout">
+      <figure class="detail-figure">
+        <button id="zoom" class="zoom" type="button" aria-pressed="false" aria-label="代表写真を拡大">
+          <img id="detail-image" alt="">
+        </button>
+        <figcaption>
+          <span>AI生成の代表写真</span>
+          <button class="text-button" id="zoom-control" type="button" aria-pressed="false">写真を拡大</button>
+        </figcaption>
+      </figure>
+      <div class="detail-information">
+        <p id="detail-definition" class="definition"></p>
+        <dl>
+          <dt>画面の特徴</dt>
+          <dd id="detail-elements"></dd>
+          <dt>他のスタイルとの違い</dt>
+          <dd id="detail-distinction"></dd>
+          <dt>被写体を変えても保つ特徴</dt>
+          <dd id="detail-invariants"></dd>
+        </dl>
+        <button id="use-style" class="button button-primary" type="button">このスタイルを使う</button>
+        <details id="representative-details">
+          <summary>代表写真の生成プロンプト</summary>
+          <p id="representative-language" class="language-note"></p>
+          <pre id="representative-prompt"></pre>
+        </details>
+      </div>
+    </div>
+  </dialog>
+
+  <template id="style-card">
+    <article class="card">
+      <button class="style-select" type="button" aria-pressed="false">
+        <span class="photo-mat"><img alt="" decoding="async"></span>
+        <span class="card-names">
+          <strong></strong>
+          <span class="card-en" lang="en"></span>
+        </span>
+      </button>
+      <div class="card-actions">
+        <button class="text-button card-detail" type="button" aria-haspopup="dialog">詳細・拡大</button>
+        <span class="selected-marker" aria-hidden="true" hidden>選択中</span>
+      </div>
+    </article>
+  </template>
+</body>
+</html>
