@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f3eb">
-  <meta name="description" content="Art Style Atlas — 画風を名前だけでなく、線・色・質感・形・陰影などから探すための画風ガイド。総合画風版と写真版のv1.0を公開中。イラスト版、インフォグラフィック版なども企画中。">
+  <meta name="description" content="Art Style Atlas — 画風を名前だけでなく、線・色・質感・形・陰影などから探すための画風ガイド。絵画版・写真版・現代イラスト版のv1.0を公開中。インフォグラフィック版なども企画中。">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Art Style Atlas — 画風を、名前から特徴へ。">
-  <meta property="og:description" content="総合画風版と写真版のv1.0を公開中。">
+  <meta property="og:description" content="絵画版・写真版・現代イラスト版のv1.0を公開中。">
   <title>Art Style Atlas — 画風を、名前から特徴へ。</title>
   <style>
     :root {
@@ -184,6 +184,8 @@
     .release-grid .release .status { margin-bottom: 20px; }
     .release-grid .release .button { margin-top: auto; }
     .photography-aside { background: #304e65; }
+    .illustration-aside { background: #914d43; }
+    @media (min-width: 901px) { .release-grid { grid-template-columns: repeat(3, minmax(0,1fr)); } }
     .edition-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
     @media (max-width: 620px) { .release-grid, .edition-grid { grid-template-columns: 1fr; } }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .button { transition: none; } }
@@ -214,8 +216,9 @@
           <div class="actions">
             <a class="button primary" href="./versions/v1.0/">絵画版を開く <span class="arrow" aria-hidden="true">↗</span></a>
             <a class="button primary" href="./photography/versions/v1.0/">写真版を開く <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="button primary" href="./contemporary-illustration/versions/v1.0/">現代イラスト版を開く <span class="arrow" aria-hidden="true">↗</span></a>
           </div>
-          <p class="micro-note">絵画版50画風・写真版50スタイルのv1.0を公開中</p>
+          <p class="micro-note">絵画版50画風・写真版50スタイル・現代イラスト版50画風のv1.0を公開中</p>
         </div>
         <div class="hero-art" role="img" aria-label="水彩、版画、幾何学的イラストを表した3枚のアートカード">
           <span class="star-dot" aria-hidden="true"></span>
@@ -268,8 +271,8 @@
 
     <div class="stats" aria-label="プロジェクト概要">
       <div class="wrap stats-grid">
-        <div class="stat"><strong>100</strong><span>収録スタイル / 各50</span></div>
-        <div class="stat"><strong>2</strong><span>公開エディション</span></div>
+        <div class="stat"><strong>150</strong><span>収録スタイル / 各50</span></div>
+        <div class="stat"><strong>3</strong><span>公開エディション</span></div>
         <div class="stat"><strong>v1.0</strong><span>現在の公開バージョン</span></div>
       </div>
     </div>
@@ -278,7 +281,7 @@
       <div class="wrap">
         <div class="section-head">
           <div><p class="kicker">01 / Explore</p><h2 id="about-title">画風の世界を探索する。</h2></div>
-          <p class="section-note">絵画版・写真版の2つのアトラスから、好みの表現を探索できます。</p>
+          <p class="section-note">絵画版・写真版・現代イラスト版の3つのアトラスから、好みの表現を探索できます。</p>
         </div>
         <div class="release-grid">
           <article class="release">
@@ -301,6 +304,16 @@
               <a class="button primary" href="./photography/versions/v1.0/">写真版を開く <span class="arrow" aria-hidden="true">↗</span></a>
             </div>
           </article>
+          <article class="release">
+            <div class="release-aside illustration-aside" aria-hidden="true"><span class="release-number">50</span><small>ILLUSTRATION STYLES</small></div>
+            <div class="release-main">
+              <div class="status">AVAILABLE NOW · v1.0</div>
+              <h3>現代イラスト版<br><span>Contemporary Illustration Atlas 50</span></h3>
+              <p>現代の生成AIイラストに見られる50種類の複合画風。作例から好みの表現を選び、自分の題材で画像生成プロンプトを作成できます。</p>
+              <ul class="feature-list" aria-label="主な収録内容"><li>50画風</li><li>特徴の解説</li><li>画像生成プロンプト</li></ul>
+              <a class="button primary" href="./contemporary-illustration/versions/v1.0/">現代イラスト版を開く <span class="arrow" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -309,19 +322,12 @@
       <div class="wrap">
         <div class="section-head">
           <div><p class="kicker">02 / Growing collection</p><h2 id="editions-title">次のエディションへ。</h2></div>
-          <p class="section-note">絵画版・写真版に続く、新しいエディションを企画しています。</p>
+          <p class="section-note">公開済みの3エディションに続く、新しいエディションを企画しています。</p>
         </div>
         <p class="editions-intro">「画風を探す」から「目的に合った表現を選ぶ」へ。分野ごとの技法・視覚属性・プロンプトを整理した<strong>テーマ別エディション</strong>を展開していきます。</p>
         <div class="edition-grid">
           <article class="edition-card">
-            <div class="edition-top"><span class="edition-index">NEXT / 01</span><span class="edition-symbol illust" aria-hidden="true">✳</span></div>
-            <p class="edition-en">ILLUSTRATION</p>
-            <h3>イラスト版</h3>
-            <p>キャラクター、絵本、漫画、広告・エディトリアルなど。線の表情、デフォルメ、塗り、テクスチャを掘り下げる版。</p>
-            <span class="edition-status">企画中</span>
-          </article>
-          <article class="edition-card">
-            <div class="edition-top"><span class="edition-index">NEXT / 02</span><span class="edition-symbol infographic" aria-hidden="true">▥</span></div>
+            <div class="edition-top"><span class="edition-index">NEXT / 01</span><span class="edition-symbol infographic" aria-hidden="true">▥</span></div>
             <p class="edition-en">INFOGRAPHICS</p>
             <h3>インフォグラフィック版</h3>
             <p>図解、ダイアグラム、データ可視化、説明図など。情報の階層、配色、レイアウト、視線誘導を整理する版。</p>
@@ -366,7 +372,7 @@
     <div class="wrap">
       <div class="footer-grid">
         <div><div class="footer-title">Art Style Atlas</div><p>Exploring the grammar of visual expression.</p></div>
-        <div class="footer-links"><a href="./versions/v1.0/">絵画版 v1.0</a><a href="./photography/versions/v1.0/">写真版 v1.0</a><a href="https://github.com/aokikenichi/art-style-atlas" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="#main">Back to top ↑</a></div>
+        <div class="footer-links"><a href="./versions/v1.0/">絵画版 v1.0</a><a href="./photography/versions/v1.0/">写真版 v1.0</a><a href="./contemporary-illustration/versions/v1.0/">現代イラスト版 v1.0</a><a href="https://github.com/aokikenichi/art-style-atlas" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="#main">Back to top ↑</a></div>
       </div>
       <div class="copyright">© 2026 Art Style Atlas. An evolving visual style project.</div>
     </div>
