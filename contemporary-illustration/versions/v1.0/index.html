@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="現代イラストの多彩な複合画風を探索し、自分の創作に活用するための画像生成プロンプト図鑑。">
+  <meta name="theme-color" content="#182a34">
+  <title>Contemporary Illustration Atlas 50</title>
+  <link rel="icon" href="./assets/atlas-mark.png" type="image/png">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script src="./data/styles.js" defer></script>
+  <script src="./assets/app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#gallery">ギャラリーへ移動</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="https://aokikenichi.github.io/art-style-atlas/index.html" aria-label="Art Style Atlas シリーズトップ" lang="en">Art Style <span>Atlas</span></a>
+      <nav aria-label="サイト内">
+        <a href="#gallery">画風一覧</a>
+        <a href="#studio">プロンプト作成</a>
+        <a href="#about" lang="en">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="site-title">
+      <div class="shell intro-inner">
+        <div class="intro-copy">
+          <p class="section-label" lang="en">50 Visual Recipes for Contemporary AI Art</p>
+          <h1 id="site-title" lang="en"><span>Contemporary</span> <span>Illustration Atlas <em>50</em></span></h1>
+          <p class="intro-description">現代イラストの多彩な複合画風を探索し、自分の創作に活用するための画像生成プロンプト図鑑。</p>
+          <div class="intro-actions">
+            <a class="button primary" href="#gallery">画風を探す</a>
+            <a class="button secondary" href="#studio">プロンプトを作る</a>
+          </div>
+        </div>
+        <div class="intro-art" id="intro-art" aria-label="画風の見本"></div>
+      </div>
+    </section>
+
+    <section class="shell gallery-section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="section-heading">
+        <div>
+          <p class="section-label" lang="en">Style Gallery</p>
+          <h2 id="gallery-heading">画風を選ぶ</h2>
+        </div>
+        <p class="gallery-note">掲載イラストは画像生成AIによる作例です。</p>
+      </div>
+      <div class="gallery-tools">
+        <label class="search-box">
+          <span class="sr-only">画風名・技法・特徴で検索</span>
+          <input id="search" type="search" placeholder="画風名・技法・特徴で検索" autocomplete="off">
+        </label>
+        <p id="match-count" class="match-count" role="status"></p>
+        <div class="categories" id="categories" role="group" aria-label="画風のカテゴリ"></div>
+        <button class="text-button filter-reset" id="filters-reset" type="button" hidden>絞り込みを解除</button>
+      </div>
+      <p id="loading-state" class="empty-state">画風を読み込んでいます。</p>
+      <noscript><p class="empty-state">画風の閲覧とプロンプトの作成にはJavaScriptが必要です。</p></noscript>
+      <p id="no-matches" class="empty-state" hidden>条件に一致する画風がありません。検索語やカテゴリを変えてお試しください。</p>
+      <div class="gallery-grid" id="gallery-grid"></div>
+    </section>
+
+    <section class="studio-section" id="studio" aria-labelledby="studio-heading">
+      <div class="shell">
+        <div class="section-heading">
+          <div>
+            <p class="section-label" lang="en">Prompt Studio</p>
+            <h2 id="studio-heading" tabindex="-1">プロンプトを作る</h2>
+          </div>
+          <p class="section-note">画風を選ぶとプロンプト案が表示されます。主題を入力し、必要な項目だけ追記してください。</p>
+        </div>
+        <div class="studio-grid">
+          <form id="prompt-form" class="studio-panel">
+            <div class="panel-heading">
+              <h3>描きたい内容</h3>
+              <button class="text-button" id="load-example" type="button">このスタイルの使用例を入力</button>
+            </div>
+            <label class="field style-field">
+              <span>画風</span>
+              <select id="style-picker" aria-label="画風を切り替える"></select>
+            </label>
+            <div id="studio-fields"></div>
+            <div id="subject-guidance" class="subject-guidance" hidden>
+              <p id="guidance-text"></p>
+              <button class="text-button" id="load-guidance" type="button">素材の指定例を読み込む</button>
+            </div>
+          </form>
+          <div class="studio-panel studio-result" id="studio-result">
+            <div class="panel-heading">
+              <h3>プロンプト</h3>
+              <div id="language-controls" class="toggle-group" role="group" aria-label="プロンプトの言語">
+                <button type="button" data-language="ja" aria-pressed="true">日本語</button>
+                <button type="button" data-language="en" aria-pressed="false" lang="en">English</button>
+              </div>
+            </div>
+            <div class="style-in-use">
+              <p class="micro" lang="en">Style Prompt</p>
+              <h4 id="active-style"></h4>
+              <p id="active-style-prompt"></p>
+              <button class="text-button" id="studio-details" type="button">画風詳細・見本の生成原文</button>
+            </div>
+            <label class="field output-field" for="result">生成プロンプト（入力内容を自動反映）</label>
+            <textarea id="result" readonly spellcheck="false" rows="11"></textarea>
+            <div class="result-actions">
+              <button class="button primary" id="copy-result" type="button" disabled>プロンプトをコピー</button>
+              <button class="button secondary" id="reset-inputs" type="button">入力をリセット</button>
+            </div>
+            <p class="field-note">言語を切り替えても、入力した内容は原文のまま使われます。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell about-section" id="about" aria-labelledby="about-heading">
+      <div>
+        <p class="section-label" lang="en">About the Atlas</p>
+        <h2 id="about-heading">この図鑑について</h2>
+      </div>
+      <div class="about-copy">
+        <p>50画風それぞれに、代表イラストと、題材を入れ替えて使える日英のStyle Promptを収録しています。画風の詳細で、代表画像と補足作例の生成原文を確認できます。</p>
+        <h3>生成検証の範囲</h3>
+        <p id="validation-scope"></p>
+        <details>
+          <summary>別題材で生成を確認した画風</summary>
+          <ul id="validation-list"></ul>
+        </details>
+        <p>モデル、題材、言語、生成ごとの設定によって結果は変わります。縦横比の指定は幅と高さの目安として使い、必要に応じて生成ツール側でも設定してください。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="masthead footer">
+    <div class="shell masthead-inner">
+      <span lang="en">Contemporary Illustration Atlas 50 · v1.0</span>
+      <a href="https://aokikenichi.github.io/art-style-atlas/index.html">Art Style Atlas シリーズトップ</a>
+      <a href="#top">ページの先頭へ</a>
+    </div>
+  </footer>
+
+  <dialog id="style-dialog" class="style-dialog" aria-labelledby="detail-title">
+    <div class="dialog-bar">
+      <span class="section-label" id="detail-category"></span>
+      <button class="button secondary dialog-close" type="button" data-close="style" aria-label="画風詳細を閉じる" autofocus>閉じる <span aria-hidden="true">×</span></button>
+    </div>
+    <div class="detail-layout">
+      <div class="detail-heading">
+        <h2 id="detail-title"></h2>
+        <p id="detail-title-en" class="english-title" lang="en"></p>
+        <button class="button primary detail-use" id="use-style" type="button">この画風でプロンプトを作る</button>
+      </div>
+      <figure class="detail-figure" id="detail-figure">
+        <div id="detail-image"></div>
+        <figcaption id="detail-caption"></figcaption>
+      </figure>
+      <div class="detail-copy">
+        <h3>画風の定義</h3>
+        <p id="detail-definition"></p>
+        <h3>中核的な表現特徴</h3>
+        <ul id="detail-features" class="features"></ul>
+        <h3>主な複合技法</h3>
+        <ul id="detail-techniques" class="techniques"></ul>
+      </div>
+    </div>
+    <div class="detail-bottom">
+      <div class="panel-heading">
+        <h3 lang="en">Style Prompt</h3>
+        <div id="detail-language" class="toggle-group" role="group" aria-label="Style Promptの言語">
+          <button type="button" data-language="ja" aria-pressed="true">日本語</button>
+          <button type="button" data-language="en" aria-pressed="false" lang="en">English</button>
+        </div>
+      </div>
+      <pre id="detail-style-prompt" class="prompt-text"></pre>
+      <button class="button secondary" id="copy-style" type="button">Style Promptをコピー</button>
+      <details class="source-disclosure" id="sample-details">
+        <summary>代表画像の生成プロンプト原文</summary>
+        <pre id="sample-prompt" class="prompt-text" lang="en"></pre>
+        <button class="button secondary" id="copy-sample" type="button">見本の生成原文をコピー</button>
+      </details>
+      <section id="supplemental" class="supplemental" aria-labelledby="supplemental-heading" hidden>
+        <h3 id="supplemental-heading">補足作例</h3>
+        <div id="supplemental-items"></div>
+      </section>
+    </div>
+    <div class="toast" id="detail-toast" role="status"></div>
+  </dialog>
+
+  <dialog id="zoom-dialog" class="zoom-dialog" aria-labelledby="zoom-title">
+    <div class="zoom-bar">
+      <p id="zoom-title"></p>
+      <button class="button dialog-close" type="button" data-close="zoom" aria-label="画像拡大を閉じる" autofocus>閉じる <span aria-hidden="true">×</span></button>
+    </div>
+    <div class="zoom-stage" id="zoom-stage"></div>
+    <button class="button zoom-detail" id="zoom-detail" type="button">画風の詳細を見る</button>
+  </dialog>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
