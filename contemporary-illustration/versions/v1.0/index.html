@@ -15,11 +15,9 @@
   <a class="skip-link" href="#gallery">ギャラリーへ移動</a>
   <header class="masthead">
     <div class="shell masthead-inner">
-      <a class="brand" href="https://aokikenichi.github.io/art-style-atlas/index.html" aria-label="Art Style Atlas シリーズトップ" lang="en">Art Style <span>Atlas</span></a>
+      <a class="brand" href="https://aokikenichi.github.io/art-style-atlas/index.html" aria-label="Art Style Atlas シリーズトップ" lang="en">Contemporary Illustration <span>Atlas 50</span></a>
       <nav aria-label="サイト内">
-        <a href="#gallery">画風一覧</a>
-        <a href="#studio">プロンプト作成</a>
-        <a href="#about" lang="en">About</a>
+        <a href="https://aokikenichi.github.io/art-style-atlas/index.html">Art Style Atlas シリーズトップ</a>
       </nav>
     </div>
   </header>
@@ -29,21 +27,18 @@
       <div class="shell intro-inner">
         <div class="intro-copy">
           <p class="section-label" lang="en">50 Visual Recipes for Contemporary AI Art</p>
-          <h1 id="site-title" lang="en"><span>Contemporary</span> <span>Illustration Atlas <em>50</em></span></h1>
+          <h1 id="site-title">画風を選んで、<br>描きたいものを自由に。</h1>
           <p class="intro-description">現代イラストの多彩な複合画風を探索し、自分の創作に活用するための画像生成プロンプト図鑑。</p>
           <div class="intro-actions">
-            <a class="button primary" href="#gallery">画風を探す</a>
             <a class="button secondary" href="#studio">プロンプトを作る</a>
           </div>
         </div>
-        <div class="intro-art" id="intro-art" aria-label="画風の見本"></div>
       </div>
     </section>
 
     <section class="shell gallery-section" id="gallery" aria-labelledby="gallery-heading">
       <div class="section-heading">
         <div>
-          <p class="section-label" lang="en">Style Gallery</p>
           <h2 id="gallery-heading">画風を選ぶ</h2>
         </div>
         <p class="gallery-note">掲載イラストは画像生成AIによる作例です。</p>
@@ -67,7 +62,6 @@
       <div class="shell">
         <div class="section-heading">
           <div>
-            <p class="section-label" lang="en">Prompt Studio</p>
             <h2 id="studio-heading" tabindex="-1">プロンプトを作る</h2>
           </div>
           <p class="section-note">画風を選ぶとプロンプト案が表示されます。主題を入力し、必要な項目だけ追記してください。</p>
@@ -76,12 +70,8 @@
           <form id="prompt-form" class="studio-panel">
             <div class="panel-heading">
               <h3>描きたい内容</h3>
-              <button class="text-button" id="load-example" type="button">このスタイルの使用例を入力</button>
+              <button class="button secondary small-button" id="load-example" type="button">このスタイルの使用例を入力</button>
             </div>
-            <label class="field style-field">
-              <span>画風</span>
-              <select id="style-picker" aria-label="画風を切り替える"></select>
-            </label>
             <div id="studio-fields"></div>
             <div id="subject-guidance" class="subject-guidance" hidden>
               <p id="guidance-text"></p>
@@ -97,18 +87,19 @@
               </div>
             </div>
             <div class="style-in-use">
-              <p class="micro" lang="en">Style Prompt</p>
+              <p class="micro">汎用Styleプロンプトの表現部分</p>
               <h4 id="active-style"></h4>
               <p id="active-style-prompt"></p>
-              <button class="text-button" id="studio-details" type="button">画風詳細・見本の生成原文</button>
             </div>
-            <label class="field output-field" for="result">生成プロンプト（入力内容を自動反映）</label>
+            <label class="field output-field" for="result">生成プロンプト</label>
             <textarea id="result" readonly spellcheck="false" rows="11"></textarea>
             <div class="result-actions">
               <button class="button primary" id="copy-result" type="button" disabled>プロンプトをコピー</button>
               <button class="button secondary" id="reset-inputs" type="button">入力をリセット</button>
             </div>
             <p class="field-note">言語を切り替えても、入力した内容は原文のまま使われます。</p>
+            <button class="text-button" id="studio-details" type="button">代表イラストの生成プロンプトを見る</button>
+            <a class="text-button return-gallery" href="#gallery">画風一覧に戻る</a>
           </div>
         </div>
       </div>
@@ -136,7 +127,7 @@
     <div class="shell masthead-inner">
       <span lang="en">Contemporary Illustration Atlas 50 · v1.0</span>
       <a href="https://aokikenichi.github.io/art-style-atlas/index.html">Art Style Atlas シリーズトップ</a>
-      <a href="#top">ページの先頭へ</a>
+      <a href="#gallery">画風一覧に戻る</a>
     </div>
   </footer>
 
@@ -149,7 +140,7 @@
       <div class="detail-heading">
         <h2 id="detail-title"></h2>
         <p id="detail-title-en" class="english-title" lang="en"></p>
-        <button class="button primary detail-use" id="use-style" type="button">この画風でプロンプトを作る</button>
+        <button class="button primary detail-use" id="use-style" type="button">この画風を使う</button>
       </div>
       <figure class="detail-figure" id="detail-figure">
         <div id="detail-image"></div>

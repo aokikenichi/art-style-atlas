@@ -371,3 +371,54 @@ dialog::backdrop { background: #101f29bc; }
 
 /* Allow more of the completed prompt to be visible at once. */
 #result { min-height: 340px; }
+
+/* Series alignment: Photography Style Atlas v1.0 */
+:root { --paper:#f6f5ef; --sheet:#fffefa; --ink:#21333a; --muted:#526569; --line:#cfd9d3; --teal:#266762; --teal-dark:#1a514d; --nav:#1c3039; --serif:"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",Georgia,serif; font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif; }
+.shell { width:min(1220px,calc(100% - 72px)); padding-inline:0; }
+.brand { white-space:normal; font-size:clamp(1.15rem,2.3vw,1.54rem); line-height:1.2; }
+.masthead-inner { flex-wrap:wrap; padding-block:12px; gap:8px 22px; }
+.masthead nav a { text-decoration:underline; }
+.intro { background:linear-gradient(110deg,#eee8dc,#edf2ed 88%); }
+.intro-inner { display:block; min-height:0; padding-block:32px 35px; }
+.intro-copy { display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:2rem; align-items:end; }
+.intro-copy > :not(.intro-actions) { grid-column:1; }
+.intro .section-label { letter-spacing:.07em; }
+.intro h1 { font-size:clamp(2rem,4.1vw,3.32rem); line-height:1.35; letter-spacing:-.028em; margin-block:.35rem 0; }
+.intro-description { max-width:42rem; margin-top:12px; }
+.intro-actions { grid-column:2; grid-row:2/4; margin-top:0; }
+h2 { font-size:clamp(1.38rem,2.25vw,1.8rem); line-height:1.35; }
+.gallery-section { padding-block:29px 46px; }
+.section-heading { margin-bottom:14px; align-items:baseline; }
+.gallery-tools { gap:11px 13px; margin-bottom:17px; }
+.search-box input { min-height:44px; }
+.gallery-grid { grid-template-columns:repeat(5,minmax(0,1fr)); gap:15px; }
+.card { border-radius:8px; min-width:0; }
+.card[aria-current] { border-color:var(--teal); box-shadow:0 0 0 2px #26676239; background:#f1f6f0; }
+.style-select { display:flex; flex-direction:column; flex:1; width:100%; padding:0; border:0; background:transparent; text-align:start; color:var(--ink); }
+.card-image { display:block; aspect-ratio:1.24; background:#222b2e; cursor:pointer; }
+.card-image img { position:absolute; height:100%; max-height:none; object-fit:contain; }
+.card-names { display:grid; gap:2px; padding:10px 11px 4px; }
+.card-names strong { font-size:.9375rem; line-height:1.42; overflow-wrap:anywhere; }
+.card-names .english-title { font-size:.8125rem; line-height:1.35; overflow-wrap:anywhere; }
+.card-controls { align-items:center; justify-content:space-between; gap:5px; padding:0 11px 4px; }
+.selected-marker { color:var(--teal-dark); font-size:.75rem; font-weight:750; }
+.text-button { min-height:36px; }
+.studio-section { background:transparent; border:0; padding-block:0 45px; }
+.studio-grid { grid-template-columns:minmax(0,.93fr) minmax(0,1.07fr); gap:20px; }
+.studio-panel { padding:clamp(16px,2.25vw,28px); border-color:var(--line); border-radius:12px; box-shadow:0 8px 18px #2038370a; }
+.panel-heading { margin-bottom:17px; }
+.button { border-radius:7px; min-height:44px; }
+.small-button { min-height:40px; padding:6px 11px; }
+#studio-fields { gap:13px 10px; }
+.field { font-size:.875rem; }
+.field :is(input,select,textarea), #result { background:#fafbf7; border-color:var(--line); border-radius:6px; }
+#subject { min-height:92px; }
+.field textarea { min-height:76px; }
+.toggle-group { padding:0; gap:7px; background:transparent; }
+.toggle-group button { min-height:40px; border-radius:7px; padding:6px 11px; }
+.style-in-use { background:#eaf1ec; border-color:var(--teal); padding:12px 14px; }
+.style-in-use .micro { font-size:.8125rem; letter-spacing:0; }
+.return-gallery { display:block; width:fit-content; }
+@media(max-width:1000px){.gallery-grid{grid-template-columns:repeat(4,minmax(0,1fr));}}
+@media(max-width:810px){.shell{width:calc(100% - 38px)} .gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr))} .studio-grid{grid-template-columns:minmax(0,1fr);gap:14px} .intro-copy{display:block} .intro-actions{margin-top:18px}}
+@media(max-width:600px){.shell{width:calc(100% - 28px)} .intro-inner{padding-block:25px} .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px} .card-names{padding:8px 8px 3px} .card-controls{padding-inline:8px} .gallery-section{padding-block:23px 32px} .card-image{aspect-ratio:1.24} .card-image img{position:absolute;height:100%;max-height:none} .gallery-tools{grid-template-columns:minmax(0,1fr) auto} .categories{grid-column:1/-1}}

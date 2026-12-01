@@ -3,7 +3,6 @@
 const byId = (id) => document.getElementById(id);
 const styleDialog = byId('style-dialog');
 const zoomDialog = byId('zoom-dialog');
-const stylePicker = byId('style-picker');
 const result = byId('result');
 const search = byId('search');
 const gallery = byId('gallery-grid');
@@ -67,53 +66,37 @@ function imageButton(art, title, style, options = {}) {
   return control;
 }
 
-function renderFeatured() {
-  const featured = [
-    ['CI-30', '(max-width: 710px) 150px, (max-width: 1080px) 15vw, 180px'],
-    ['CI-31', '(max-width: 710px) 315px, (max-width: 1080px) 29vw, 350px'],
-  ];
-  for (const [id, sizes] of featured) {
-    const style = stylesById.get(id);
-    const print = button('', 'feature-print', () => openDetail(style));
-    const caption = element('span', 'feature-caption');
-    caption.append(element('span', 'style-id', id), element('span', '', style.title_ja));
-    const img = imageFor(style, { preview: sizes });
-    if (id === 'CI-31') img.fetchPriority = 'high';
-    print.append(img, caption);
-    print.setAttribute('aria-label', style.title_ja + 'の画風詳細');
-    byId('intro-art').append(print);
-  }
-}
-
 function createCard(style, index) {
   const card = element('article', 'card');
   card.id = style.id;
   card.setAttribute('aria-labelledby', style.id + '-title');
-  const sizes = '(max-width: 480px) 92vw, (max-width: 710px) 45vw, (max-width: 1080px) 30vw, (max-width: 1420px) 22vw, 311px';
-  const copy = element('div', 'card-copy');
-  const meta = element('p', 'card-meta');
-  meta.append(element('span', 'style-id', style.id), element('span', '', style.category));
-  const title = element('h3', '', style.title_ja);
+  const sizes = '(max-width: 600px) 45vw, (max-width: 810px) 30vw, (max-width: 1000px) 23vw, 235px';
+  const choose = button('', 'style-select', () => useStyle(style));
+  choose.setAttribute('aria-label', style.title_ja + 'を選ぶ');
+  choose.setAttribute('aria-pressed', 'false');
+  const mat = element('span', 'card-image');
+  mat.append(imageFor(style, { preview: sizes, lazy: index > 9, alt: style.approved_image_observation_ja }));
+  const names = element('span', 'card-names');
+  const title = element('strong', '', style.title_ja);
   title.id = style.id + '-title';
-  const english = element('p', 'english-title', style.title_en);
+  const english = element('span', 'english-title', style.title_en);
   english.lang = 'en';
+  names.append(title, english);
+  choose.append(mat, names);
   const details = button('詳細・拡大', 'text-button', () => openDetail(style));
   details.setAttribute('aria-label', style.title_ja + 'の詳細を見る');
-  const use = button('この画風を選ぶ', 'text-button', () => useStyle(style));
-  use.setAttribute('aria-label', style.title_ja + 'でプロンプトを作る');
+  const marker = element('span', 'selected-marker', '選択中');
+  marker.hidden = true;
+  marker.setAttribute('aria-hidden', 'true');
   const actions = element('div', 'card-controls');
-  actions.append(details, use);
-  copy.append(meta, title, english, element('p', 'card-summary', style.summary), actions);
-  const choose = button('', 'card-image', () => useStyle(style));
-  choose.setAttribute('aria-label', style.title_ja + 'を選ぶ');
-  choose.append(imageFor(style, { preview: sizes, lazy: index > 3, alt: style.approved_image_observation_ja }));
-  card.append(choose, copy);
+  actions.append(details, marker);
+  card.append(choose, actions);
   const keywordText = [
     style.id, style.title_ja, style.title_en, style.category, style.summary, ...style.techniques,
     style.definition_ja, ...style.core_features.ja, ...style.core_features.en,
     style.style_prompt.ja, style.style_prompt.en,
   ].join(' ');
-  return { card, category: style.category, keywords: normalize(keywordText) };
+  return { card, choose, marker, category: style.category, keywords: normalize(keywordText) };
 }
 
 function filterGallery() {
@@ -185,10 +168,7 @@ function makeFields() {
     const hint=element('span','sr-only'); hint.id=input.id+'-hint'; input.setAttribute('aria-describedby',hint.id);
     field.append(label,input,hint); byId('studio-fields').append(field); fields.set(key,{input,hint});
   }
-  for (const style of atlasData.styles) {
-    const option = element('option', '', style.id + ' · ' + style.title_ja);
-    option.value = style.id; stylePicker.append(option);
-  }
+
 }
 
 function renderPrompt() {
@@ -218,9 +198,11 @@ function updateToggles(id, currentLanguage) {
 }
 
 function renderStudio() {
-  stylePicker.value = activeStyle.id;
-  for (const { card } of cardEntries) {
-    if (card.id === activeStyle.id) card.setAttribute('aria-current', 'true');
+  for (const { card, choose, marker } of cardEntries) {
+    const selected = card.id === activeStyle.id;
+    choose.setAttribute('aria-pressed', String(selected));
+    marker.hidden = !selected;
+    if (selected) card.setAttribute('aria-current', 'true');
     else card.removeAttribute('aria-current');
   }
   const subjectField=fields.get('SUBJECT');
@@ -384,10 +366,6 @@ function bindControls() {
     filterGallery();
     search.focus();
   });
-  stylePicker.addEventListener('change', () => {
-    activeStyle = stylesById.get(stylePicker.value);
-    renderStudio();
-  });
   byId('prompt-form').addEventListener('submit', (event) => event.preventDefault());
   byId('studio-fields').addEventListener('input', (event) => {
     if (event.target === fields.get('SUBJECT').input) exampleSubject = undefined;
@@ -403,14 +381,13 @@ function bindControls() {
   });
   bindLanguageControls('language-controls', (nextLanguage) => {
     language = nextLanguage;
-    if (exampleSubject) fields.get('SUBJECT').input.value = exampleSubject[language];
     renderStudio();
   });
   bindLanguageControls('detail-language', (nextLanguage) => {
     detailLanguage = nextLanguage;
     renderDetailLanguage();
   });
-  byId('studio-details').addEventListener('click', () => openDetail(activeStyle));
+  byId('studio-details').addEventListener('click', () => { openDetail(activeStyle); byId('sample-details').open = true; });
   byId('use-style').addEventListener('click', () => useStyle(detailStyle));
   byId('copy-result').addEventListener('click', () => copyText(result.value, result));
   byId('copy-style').addEventListener('click', () => copyText(detailStyle.style_prompt[detailLanguage], byId('detail-style-prompt')));
@@ -431,7 +408,6 @@ if (typeof atlasData === 'undefined') {
 } else {
   stylesById = new Map(atlasData.styles.map((style) => [style.id, style]));
   activeStyle = atlasData.styles[0];
-  renderFeatured();
   makeGallery();
   makeFields();
   bindControls();
